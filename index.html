@@ -135,9 +135,9 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"/>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"/>
-<noscript><link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"/></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"/>
+<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet"/></noscript>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
@@ -157,7 +157,7 @@
   --r:18px;
 }
 html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;background:var(--ink);color:var(--text);overflow-x:hidden;cursor:default}
+body{font-family:'IBM Plex Sans',sans-serif;background:var(--ink);color:var(--text);overflow-x:hidden;cursor:default}
 body.ar{font-family:'IBM Plex Sans Arabic',sans-serif;direction:rtl}
 
 /* ── SCROLLBAR ── */
@@ -179,10 +179,10 @@ nav{
   width:34px;height:34px;
   background:linear-gradient(135deg,var(--blue),var(--blue2));
   border-radius:10px;display:flex;align-items:center;justify-content:center;
-  font-family:'Syne',sans-serif;font-weight:900;font-size:17px;color:#fff;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:900;font-size:17px;color:#fff;
   box-shadow:0 4px 14px rgba(37,99,235,0.4);
 }
-.nav-logo-text{font-family:'Syne',sans-serif;font-weight:800;font-size:19px;color:#fff}
+.nav-logo-text{font-family:'IBM Plex Sans',sans-serif;font-weight:800;font-size:19px;color:#fff}
 .nav-right{display:flex;align-items:center;gap:10px}
 .nav-lang{
   background:rgba(255,255,255,0.06);border:1px solid var(--border);
@@ -259,9 +259,9 @@ nav{
 }
 @keyframes blink{0%,100%{opacity:1}50%{opacity:0.3}}
 .hero h1{
-  font-family:'Syne',sans-serif;font-weight:900;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:900;
   font-size:clamp(40px,7vw,88px);
-  line-height:0.95;letter-spacing:-3px;
+  line-height:1.02;letter-spacing:-2.5px;
   margin-bottom:28px;
   animation:up 0.8s 0.1s ease both;
 }
@@ -324,7 +324,7 @@ body.ar .hero h1{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0;
 }
 .hero-num:last-child{border-right:none}
 .hero-num-val{
-  font-family:'Syne',sans-serif;font-weight:900;font-size:28px;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:900;font-size:28px;
   background:linear-gradient(135deg,#fff,#93c5fd);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
   display:block;margin-bottom:4px;
@@ -368,7 +368,7 @@ body.ar .hero h1{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0;
 .s-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .s-card{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:10px;padding:10px 12px}
 .s-card-l{font-size:9px;color:var(--text2);margin-bottom:4px;text-transform:uppercase;letter-spacing:0.5px}
-.s-card-v{font-size:17px;font-weight:700;font-family:'Syne',sans-serif}
+.s-card-v{font-size:17px;font-weight:700;font-family:'IBM Plex Sans',sans-serif}
 .s-table{background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px;overflow:hidden}
 .s-row{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--border);font-size:10px}
 .s-row:last-child{border-bottom:none}
@@ -389,7 +389,7 @@ body.ar .hero h1{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0;
   text-transform:uppercase;letter-spacing:2px;margin-bottom:16px;
 }
 .story-h2{
-  font-family:'Syne',sans-serif;font-weight:900;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:900;
   font-size:clamp(30px,5vw,56px);
   line-height:1.05;letter-spacing:-1.5px;
   margin-bottom:20px;max-width:680px;
@@ -403,7 +403,7 @@ body.ar .story-h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0
 .pain-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:80px}
 .pain-card{background:var(--ink2);padding:28px 24px;position:relative}
 .pain-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,rgba(220,38,38,0.5),transparent)}
-.pain-num{font-family:'Syne',sans-serif;font-size:40px;font-weight:900;color:rgba(220,38,38,0.25);margin-bottom:8px;line-height:1}
+.pain-num{font-family:'IBM Plex Sans',sans-serif;font-size:40px;font-weight:900;color:rgba(220,38,38,0.25);margin-bottom:8px;line-height:1}
 .pain-title{font-size:15px;font-weight:700;color:var(--text);margin-bottom:6px}
 .pain-desc{font-size:13px;color:var(--text2);line-height:1.6}
 .solution-strip{
@@ -428,7 +428,7 @@ body.ar .story-h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0
 .stat-item{text-align:center;padding:0 16px}
 .stat-item+.stat-item{border-left:1px solid var(--border)}
 .stat-num{
-  font-family:'Syne',sans-serif;font-weight:800;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:800;
   font-size:clamp(28px,3.4vw,44px);line-height:1;margin-bottom:10px;
   background:linear-gradient(135deg,#60a5fa,#818cf8);
   -webkit-background-clip:text;background-clip:text;color:transparent;
@@ -455,7 +455,7 @@ body.ar .story-h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0
   text-transform:uppercase;letter-spacing:2px;margin-bottom:16px;
 }
 .feat-h2{
-  font-family:'Syne',sans-serif;font-weight:900;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:900;
   font-size:clamp(28px,4.5vw,52px);
   line-height:1.05;letter-spacing:-1.5px;
   color:#0f172a;margin-bottom:14px;
@@ -505,7 +505,7 @@ body.ar .feat-h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0;
 .dealer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 .dealer-left .eyebrow{font-size:13px;font-weight:600;color:var(--gold);text-transform:uppercase;letter-spacing:2px;margin-bottom:16px}
 .dealer-left h2{
-  font-family:'Syne',sans-serif;font-weight:900;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:900;
   font-size:clamp(28px,4vw,48px);
   line-height:1.05;letter-spacing:-1.5px;margin-bottom:20px;
 }
@@ -543,7 +543,7 @@ body.ar .dealer-left h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spa
 .dc-org{font-size:12px;color:var(--text2)}
 .dc-metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
 .dc-metric{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:10px;padding:12px}
-.dc-metric-val{font-family:'Syne',sans-serif;font-size:22px;font-weight:800;margin-bottom:2px}
+.dc-metric-val{font-family:'IBM Plex Sans',sans-serif;font-size:22px;font-weight:800;margin-bottom:2px}
 .dc-metric-label{font-size:11px;color:var(--text2)}
 .dc-lead{
   background:rgba(37,211,102,0.06);border:1px solid rgba(37,211,102,0.15);
@@ -571,7 +571,7 @@ body.ar .dealer-left h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spa
 .testi-inner{max-width:1100px;margin:0 auto}
 .testi-eyebrow{font-size:13px;font-weight:700;color:#6366f1;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px}
 .testi-h2{
-  font-family:'Syne',sans-serif;font-weight:900;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:900;
   font-size:clamp(28px,4.5vw,48px);
   letter-spacing:-1.5px;color:#0f172a;margin-bottom:56px;
 }
@@ -603,7 +603,7 @@ body.ar .testi-h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0
 .comp-inner{max-width:900px;margin:0 auto}
 .comp-eyebrow{font-size:13px;font-weight:600;color:var(--cyan);text-transform:uppercase;letter-spacing:2px;margin-bottom:16px;text-align:center}
 .comp-h2{
-  font-family:'Syne',sans-serif;font-weight:900;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:900;
   font-size:clamp(28px,4.5vw,48px);
   letter-spacing:-1.5px;text-align:center;margin-bottom:56px;
 }
@@ -643,7 +643,7 @@ table.comp tr:hover td.nex{background:rgba(37,99,235,0.08)}
 .price-inner{max-width:1160px;margin:0 auto}
 .price-eyebrow{font-size:13px;font-weight:700;color:var(--blue2);text-transform:uppercase;letter-spacing:2px;margin-bottom:16px;text-align:center}
 .price-h2{
-  font-family:'Syne',sans-serif;font-weight:900;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:900;
   font-size:clamp(28px,4.5vw,48px);
   letter-spacing:-1.5px;color:#0f172a;text-align:center;margin-bottom:8px;
 }
@@ -670,7 +670,7 @@ body.ar .price-h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0
 }
 .price-plan{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#64748b;margin-bottom:10px}
 .price-card.hot .price-plan{color:var(--text2)}
-.price-amount{font-family:'Syne',sans-serif;font-weight:900;font-size:40px;color:#0f172a;line-height:1;margin-bottom:4px}
+.price-amount{font-family:'IBM Plex Sans',sans-serif;font-weight:900;font-size:40px;color:#0f172a;line-height:1;margin-bottom:4px}
 .price-card.hot .price-amount{color:#fff}
 .price-period{font-size:13px;color:#64748b;margin-bottom:28px}
 .price-card.hot .price-period{color:var(--text2)}
@@ -715,7 +715,7 @@ body.ar .pz-toggle[data-bill="y"] .pz-knob{transform:translateX(-100%)}
 .price-card.hot .pz-for{color:#aab6cc}
 .pz-price{display:flex;align-items:baseline;gap:6px;line-height:1;min-height:64px}
 .pz-cur{font-size:16px;font-weight:700;color:#64748b}
-.pz-amt{font-family:'Syne',sans-serif;font-weight:900;font-size:56px;letter-spacing:-1.5px;color:#0f172a;font-variant-numeric:tabular-nums;display:inline-block;transition:opacity .18s ease,transform .18s ease}
+.pz-amt{font-family:'IBM Plex Sans',sans-serif;font-weight:900;font-size:56px;letter-spacing:-1.5px;color:#0f172a;font-variant-numeric:tabular-nums;display:inline-block;transition:opacity .18s ease,transform .18s ease}
 .pz-amt.pz-word{font-size:40px;letter-spacing:-0.5px}
 body.ar .pz-amt.pz-word{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:32px;letter-spacing:0}
 .pz-amt.pz-swap{opacity:0;transform:translateY(6px)}
@@ -739,7 +739,7 @@ body.ar .pz-amt.pz-word{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:
 .pz-trust svg{color:#16a34a;flex-shrink:0}
 .pz-extra{text-align:center;color:#64748b;font-size:13px;margin-top:16px}
 .pz-compare{margin-top:72px}
-.pz-ch{font-family:'Syne',sans-serif;font-weight:800;font-size:26px;letter-spacing:-0.5px;color:#0f172a;text-align:center;margin-bottom:24px}
+.pz-ch{font-family:'IBM Plex Sans',sans-serif;font-weight:800;font-size:26px;letter-spacing:-0.5px;color:#0f172a;text-align:center;margin-bottom:24px}
 body.ar .pz-ch{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0}
 .pz-scroll{overflow-x:auto;border:1px solid rgba(0,0,0,0.08);border-radius:20px;background:#fff}
 .pz-scroll:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
@@ -771,7 +771,7 @@ body.ar .pz-table .pz-grp th{text-transform:none;letter-spacing:0;text-align:rig
   background-size:48px 48px;
 }
 .cta-section h2{
-  font-family:'Syne',sans-serif;font-weight:900;
+  font-family:'IBM Plex Sans',sans-serif;font-weight:900;
   font-size:clamp(30px,5vw,60px);
   color:#fff;margin-bottom:16px;letter-spacing:-1.5px;
   position:relative;
@@ -801,7 +801,7 @@ footer{
   border-top:1px solid var(--border);
   padding:48px 24px;text-align:center;
 }
-.footer-logo{font-family:'Syne',sans-serif;font-weight:900;font-size:22px;color:#fff;margin-bottom:8px}
+.footer-logo{font-family:'IBM Plex Sans',sans-serif;font-weight:900;font-size:22px;color:#fff;margin-bottom:8px}
 .footer-sub{font-size:13px;color:var(--text2);margin-bottom:20px}
 .footer-links{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
 .footer-links a{color:var(--text2);text-decoration:none;font-size:13px;transition:color 0.2s}
@@ -919,7 +919,7 @@ footer{
 }
 .ademo-stat.lit { border-color: rgba(37,99,235,0.4); background: rgba(37,99,235,0.07); }
 .ademo-stat-l { font-size: 9px; color: #374151; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 5px; }
-.ademo-stat-v { font-family: 'Syne',sans-serif; font-size: 20px; font-weight: 800; }
+.ademo-stat-v { font-family: 'IBM Plex Sans',sans-serif; font-size: 20px; font-weight: 800; }
 /* Shared pill */
 .ap { display: inline-block; padding: 3px 9px; border-radius: 100px; font-size: 10px; font-weight: 600; }
 .ap-new { background: rgba(96,165,250,0.15); color: #60a5fa; }
@@ -976,7 +976,7 @@ footer{
   width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
   background: rgba(37,99,235,0.12); border: 1px solid rgba(37,99,235,0.25);
   display: flex; align-items: center; justify-content: center;
-  font-family: 'Syne',sans-serif; font-size: 20px; font-weight: 900; color: #60a5fa;
+  font-family: 'IBM Plex Sans',sans-serif; font-size: 20px; font-weight: 900; color: #60a5fa;
 }
 .ademo-ai-bar-wrap { flex: 1; }
 .ademo-ai-bar-label { font-size: 10px; color: #4a5568; margin-bottom: 4px; }
@@ -1020,7 +1020,7 @@ footer{
 .ademo-inv-row:last-child { border-bottom: none; }
 .ademo-inv-label { color: #4a5568; }
 .ademo-inv-val { color: #e2e8f0; font-weight: 600; }
-.ademo-inv-val.green { color: #34d399; font-size: 14px; font-weight: 800; font-family: 'Syne',sans-serif; }
+.ademo-inv-val.green { color: #34d399; font-size: 14px; font-weight: 800; font-family: 'IBM Plex Sans',sans-serif; }
 .ademo-inv-qr { width: 48px; height: 48px; background: rgba(255,255,255,0.06); border-radius: 6px; display: flex; align-items: center; justify-content: center; }
 /* Analytics scene */
 .ademo-chart-bars { display: flex; align-items: flex-end; gap: 8px; height: 100px; padding: 0 4px; flex: 1; }
@@ -1462,19 +1462,19 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
           </div>
           <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px">
             <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:8px;text-align:center">
-              <div style="font-size:16px;font-weight:800;color:#e2e8f0;font-family:'Syne',sans-serif" id="s8-total">0</div>
+              <div style="font-size:16px;font-weight:800;color:#e2e8f0;font-family:'IBM Plex Sans',sans-serif" id="s8-total">0</div>
               <div style="font-size:9px;color:#4a5568;margin-top:2px">Total</div>
             </div>
             <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:8px;text-align:center">
-              <div style="font-size:16px;font-weight:800;color:#f87171;font-family:'Syne',sans-serif" id="s8-missed">0</div>
+              <div style="font-size:16px;font-weight:800;color:#f87171;font-family:'IBM Plex Sans',sans-serif" id="s8-missed">0</div>
               <div style="font-size:9px;color:#4a5568;margin-top:2px">Missed</div>
             </div>
             <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:8px;text-align:center">
-              <div style="font-size:16px;font-weight:800;color:#e2e8f0;font-family:'Syne',sans-serif" id="s8-avg">0m</div>
+              <div style="font-size:16px;font-weight:800;color:#e2e8f0;font-family:'IBM Plex Sans',sans-serif" id="s8-avg">0m</div>
               <div style="font-size:9px;color:#4a5568;margin-top:2px">Avg</div>
             </div>
             <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:8px;text-align:center">
-              <div style="font-size:16px;font-weight:800;color:#60a5fa;font-family:'Syne',sans-serif" id="s8-trans">0</div>
+              <div style="font-size:16px;font-weight:800;color:#60a5fa;font-family:'IBM Plex Sans',sans-serif" id="s8-trans">0</div>
               <div style="font-size:9px;color:#4a5568;margin-top:2px">Transcribed</div>
             </div>
           </div>
