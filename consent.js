@@ -3,7 +3,7 @@
    localStorage ("nx_consent" = "granted" | "denied") and can be changed from
    any element with data-cookie-settings (footer link "Cookie settings"). */
 (function () {
-  var GA_ID = 'G-PENDING';
+  var GA_ID = ''; // set to the GA4 Measurement ID (G-XXXXXXX) once Google Analytics is created
   if (!/^G-[A-Z0-9]{6,}$/.test(GA_ID)) GA_ID = '';
 
   var KEY = 'nx_consent';

@@ -697,6 +697,67 @@ body.ar .price-h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0
 }
 .price-btn.paid:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(37,99,235,0.4)}
 @media(max-width:640px){.price-grid{grid-template-columns:1fr}}
+/* ── Pricing v2: bigger prices, billing toggle, clear CTAs, trust row, full comparison ── */
+.pz-toggle-wrap{display:flex;justify-content:center;margin:-28px 0 44px}
+.pz-toggle{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;background:#f1f5f9;border:1px solid rgba(0,0,0,0.08);border-radius:14px;padding:5px}
+.pz-knob{position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(15,23,42,0.12);transition:transform .25s ease}
+.pz-toggle[data-bill="y"] .pz-knob{transform:translateX(100%)}
+body.ar .pz-toggle .pz-knob{left:auto;right:5px}
+body.ar .pz-toggle[data-bill="y"] .pz-knob{transform:translateX(-100%)}
+.pz-tg{position:relative;z-index:1;background:none;border:0;cursor:pointer;font-family:inherit;font-size:15px;font-weight:700;color:#64748b;padding:10px 22px;border-radius:10px;white-space:nowrap;transition:color .2s}
+.pz-tg[aria-pressed="true"]{color:#0f172a}
+.pz-tg:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.pz-save{display:inline-block;margin-inline-start:6px;font-size:12px;font-weight:700;color:#15803d;background:rgba(22,163,74,0.12);padding:3px 8px;border-radius:100px}
+.pz-grid{align-items:stretch}
+.pz-grid .price-card{display:flex;flex-direction:column;padding:32px 28px}
+.pz-grid .price-list{flex:1}
+.pz-for{font-size:14px;line-height:1.5;color:#64748b;margin:-2px 0 20px;min-height:42px}
+.price-card.hot .pz-for{color:#aab6cc}
+.pz-price{display:flex;align-items:baseline;gap:6px;line-height:1;min-height:64px}
+.pz-cur{font-size:16px;font-weight:700;color:#64748b}
+.pz-amt{font-family:'Syne',sans-serif;font-weight:900;font-size:56px;letter-spacing:-1.5px;color:#0f172a;font-variant-numeric:tabular-nums;display:inline-block;transition:opacity .18s ease,transform .18s ease}
+.pz-amt.pz-word{font-size:40px;letter-spacing:-0.5px}
+body.ar .pz-amt.pz-word{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:32px;letter-spacing:0}
+.pz-amt.pz-swap{opacity:0;transform:translateY(6px)}
+.pz-per{font-size:15px;color:#64748b;font-weight:500}
+.price-card.hot .pz-cur,.price-card.hot .pz-per{color:#aab6cc}
+.price-card.hot .pz-amt{color:#fff}
+.pz-bill{font-size:13px;line-height:1.5;color:#64748b;min-height:40px;margin:8px 0 22px}
+.pz-bill b{color:#15803d;font-weight:700}
+.price-card.hot .pz-bill{color:#aab6cc}
+.price-card.hot .pz-bill b{color:#4ade80}
+.pz-grid .price-btn{font-size:15px;padding:15px 12px}
+.pz-grid .price-btn.free{background:#fff;color:#0f172a;border:1.5px solid #cbd5e1}
+.pz-grid .price-btn.free:hover{border-color:var(--blue);color:var(--blue);background:#fff}
+.pz-grid .price-btn:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.pz-note{font-size:12px;line-height:1.5;color:#64748b;text-align:center;margin-top:10px;min-height:36px}
+.price-card.hot .pz-note{color:#aab6cc}
+.price-card.pz-pick{transform:translateY(-10px);box-shadow:0 0 0 2px var(--blue),0 40px 80px rgba(37,99,235,0.22)}
+@media(max-width:1024px){.price-card.pz-pick{transform:none}}
+.pz-trust{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin:40px auto 0;padding:0}
+.pz-trust li{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:#334155}
+.pz-trust svg{color:#16a34a;flex-shrink:0}
+.pz-extra{text-align:center;color:#64748b;font-size:13px;margin-top:16px}
+.pz-compare{margin-top:72px}
+.pz-ch{font-family:'Syne',sans-serif;font-weight:800;font-size:26px;letter-spacing:-0.5px;color:#0f172a;text-align:center;margin-bottom:24px}
+body.ar .pz-ch{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0}
+.pz-scroll{overflow-x:auto;border:1px solid rgba(0,0,0,0.08);border-radius:20px;background:#fff}
+.pz-scroll:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.pz-table{width:100%;min-width:640px;border-collapse:collapse;font-size:14px;color:#334155}
+.pz-table th,.pz-table td{padding:13px 18px;text-align:center;border-bottom:1px solid #eef2f7}
+.pz-table thead th{font-size:14px;font-weight:800;color:#0f172a;background:#f8faff;position:sticky;top:0}
+.pz-table tbody th[scope="row"]{text-align:start;font-weight:500;color:#334155}
+body.ar .pz-table tbody th[scope="row"]{text-align:right}
+.pz-table thead th:first-child{text-align:start}
+.pz-table .pz-grp th{text-align:start;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#64748b;background:#f8faff;padding-top:16px}
+body.ar .pz-table .pz-grp th{text-transform:none;letter-spacing:0;text-align:right}
+.pz-table .pz-hot{background:rgba(37,99,235,0.05);font-weight:600;color:#0f172a}
+.pz-table thead th.pz-hot{background:rgba(37,99,235,0.1);color:var(--blue)}
+.pz-y{color:#16a34a;font-weight:900}
+.pz-n{color:#cbd5e1}
+@media(max-width:640px){.pz-amt{font-size:48px}.pz-toggle-wrap{margin-top:-24px}.pz-tg{padding:10px 16px}}
+@media(prefers-reduced-motion:reduce){.pz-knob,.pz-amt{transition:none}}
+
 
 /* ── CTA ── */
 .cta-section{
@@ -1915,41 +1976,33 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
   <div class="price-inner">
     <div class="reveal">
       <div class="price-eyebrow" id="price-eyebrow">Pricing</div>
-      <h2 class="price-h2" id="price-h2">One flat price. Not per seat.</h2>
-      <p class="price-sub" id="price-sub">Every plan starts with a full 14-day free trial — no credit card. Cancel anytime.</p>
+      <h2 class="price-h2" id="price-h2">One flat price for the whole team.</h2>
+      <p class="price-sub" id="price-sub">Not per seat. Every plan starts with a 14-day free trial, no card needed.</p>
     </div>
-    <div class="price-grid reveal">
-      <div class="price-card">
-        <div class="price-plan" id="plA">Starter</div>
-        <div class="price-amount">SAR 349</div>
-        <div class="price-period" id="ppA">per month · flat, not per seat</div>
-        <ul class="price-list" id="pfA"><li>1 workspace · 3 users</li><li>Unlimited leads</li><li>WhatsApp inbox</li><li>VAT QR invoices</li><li>Pipeline &amp; analytics</li><li>Hijri calendar</li></ul>
-        <a href="#" onclick="openLeadModal(event,'starter')" class="price-btn free" id="pbA">Start 14-Day Trial →</a>
-      </div>
-      <div class="price-card hot">
-        <div class="price-badge" id="p-badge">Most Popular</div>
-        <div class="price-plan" id="plB">Pro</div>
-        <div class="price-amount" style="color:#fff">SAR 699</div>
-        <div class="price-period" id="ppB">per month · flat, not per seat</div>
-        <ul class="price-list" id="pfB"><li>Everything in Starter</li><li>10 users</li><li>AI lead scoring</li><li>AI WhatsApp replies (500/mo)</li><li>Call logs + transcription</li><li>Export PDF / Excel / CSV</li><li>Priority support</li></ul>
-        <a href="#" onclick="openLeadModal(event,'pro')" class="price-btn paid" id="pbB">Start 14-Day Trial →</a>
-      </div>
-      <div class="price-card">
-        <div class="price-plan" id="plC">Agency</div>
-        <div class="price-amount">SAR 1,199</div>
-        <div class="price-period" id="ppC">per month · flat, not per seat</div>
-        <ul class="price-list" id="pfC"><li>Everything in Pro</li><li>Unlimited workspaces</li><li>White-label per client</li><li>Audit log</li><li>Higher AI limits</li><li>Client reports</li></ul>
-        <a href="#" onclick="openLeadModal(event,'agency')" class="price-btn free" id="pbC">Start 14-Day Trial →</a>
-      </div>
-      <div class="price-card">
-        <div class="price-plan" id="plD">Custom</div>
-        <div class="price-amount" style="font-size:34px;padding-top:10px" id="pdV">Let's talk</div>
-        <div class="price-period" id="ppD">for bigger teams &amp; several branches</div>
-        <ul class="price-list" id="pfD"><li>Everything in Agency</li><li>AI video ads (metered)</li><li>AI lead generation</li><li>White-glove full setup</li><li>Team training</li><li>SLA support</li></ul>
-        <a href="https://wa.me/966548334354?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20Custom%20%D9%84%D9%80%20NexCRM" target="_blank" class="price-btn paid" id="pbD">Talk on WhatsApp →</a>
+    <div class="pz-toggle-wrap reveal">
+      <div class="pz-toggle" role="group" aria-label="Billing period" data-bill="m">
+        <span class="pz-knob" aria-hidden="true"></span>
+        <button type="button" class="pz-tg" data-bill="m" aria-pressed="true"><span id="pz-tm">Monthly</span></button>
+        <button type="button" class="pz-tg" data-bill="y" aria-pressed="false"><span id="pz-ty">Yearly</span> <span class="pz-save" id="pz-ts">2 months free</span></button>
       </div>
     </div>
-    <p style="text-align:center;color:#64748b;font-size:13px;margin-top:24px" id="price-extra">Pay annually → 2 months free · Optional White-Glove full setup: SAR 1,500 one-time</p>
+    <div class="price-grid pz-grid reveal">
+      <div class="price-card"><div class="price-plan" id="plA">Starter</div><p class="pz-for" id="pz-fA">For small teams moving off WhatsApp and Excel</p><div class="pz-price"><span class="pz-cur">SAR</span><span class="pz-amt" data-m="349" data-y="291">349</span><span class="pz-per" id="pz-pA">/month</span></div><div class="pz-bill" data-bill-note="starter" data-m-price="349"></div><ul class="price-list" id="pfA"><li>3 users, 1 workspace</li><li>Unlimited leads</li><li>WhatsApp inbox</li><li>VAT QR invoices</li></ul><a href="#" onclick="openLeadModal(event, pzPlan('starter'))" class="price-btn free" id="pz-bA">Request a Starter trial</a><p class="pz-note" id="pz-nA">4 short fields. We WhatsApp your login within hours.</p></div>
+      <div class="price-card hot pz-pick"><div class="price-plan" id="plB">Pro</div><p class="pz-for" id="pz-fB">For growing sales teams that want AI help</p><div class="pz-price"><span class="pz-cur">SAR</span><span class="pz-amt" data-m="699" data-y="583">699</span><span class="pz-per" id="pz-pB">/month</span></div><div class="pz-bill" data-bill-note="pro" data-m-price="699"></div><ul class="price-list" id="pfB"><li>10 users, everything in Starter</li><li>AI lead scoring</li><li>AI WhatsApp replies (500/mo)</li><li>Call logs with transcription</li></ul><a href="#" onclick="openLeadModal(event, pzPlan('pro'))" class="price-btn paid" id="pz-bB">Request a Pro trial</a><p class="pz-note" id="pz-nB">4 short fields. We WhatsApp your login within hours.</p></div>
+      <div class="price-card"><div class="price-plan" id="plC">Agency</div><p class="pz-for" id="pz-fC">For agencies running several clients</p><div class="pz-price"><span class="pz-cur">SAR</span><span class="pz-amt" data-m="1,199" data-y="999">1,199</span><span class="pz-per" id="pz-pC">/month</span></div><div class="pz-bill" data-bill-note="agency" data-m-price="1199"></div><ul class="price-list" id="pfC"><li>Unlimited users, everything in Pro</li><li>Unlimited client workspaces</li><li>White-label per client</li><li>Client reports and audit log</li></ul><a href="#" onclick="openLeadModal(event, pzPlan('agency'))" class="price-btn free" id="pz-bC">Request an Agency trial</a><p class="pz-note" id="pz-nC">4 short fields. We WhatsApp your login within hours.</p></div>
+      <div class="price-card"><div class="price-plan" id="plD">Custom</div><p class="pz-for" id="pz-fD">For several branches or a full setup</p><div class="pz-price"><span class="pz-amt pz-word" id="pdV">Custom</span></div><div class="pz-bill" data-bill-note="custom"></div><ul class="price-list" id="pfD"><li>Everything in Agency</li><li>AI lead generation</li><li>Full setup and team training</li><li>Support SLA</li></ul><a href="https://wa.me/966548334354?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20Custom%20%D9%84%D9%80%20NexCRM" target="_blank" rel="noopener" class="price-btn free" id="pz-bD">Get a quote on WhatsApp</a><p class="pz-note" id="pz-nD">Opens WhatsApp with our team, usually a reply the same day.</p></div>
+    </div>
+    <ul class="pz-trust reveal">
+      <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M5 3l14 18"/></svg><span id="pz-t1">No card needed for the trial</span></li>
+      <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><span id="pz-t2">Cancel anytime, no contract</span></li>
+      <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span id="pz-t3">Encrypted, each company’s data kept separate</span></li>
+      <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span id="pz-t4">Arabic support on WhatsApp</span></li>
+    </ul>
+    <p class="pz-extra" id="price-extra">Optional White-Glove setup: we import your data and set everything up for SAR 1,500, one time.</p>
+    <div class="pz-compare reveal">
+      <h3 class="pz-ch" id="pz-ch">Compare every feature</h3>
+      <div class="pz-scroll" tabindex="0" role="region" aria-labelledby="pz-ch"><table class="pz-table" id="pz-table"><thead><tr><th scope="col">Feature</th><th scope="col">Starter</th><th scope="col" class="pz-hot">Pro</th><th scope="col">Agency</th><th scope="col">Custom</th></tr></thead><tbody><tr class="pz-grp"><th scope="rowgroup" colspan="5">Team</th></tr><tr><th scope="row">Users</th><td>3</td><td class="pz-hot">10</td><td>Unlimited</td><td>Unlimited</td></tr><tr><th scope="row">Workspaces</th><td>1</td><td class="pz-hot">1</td><td>Unlimited</td><td>Unlimited</td></tr><tr class="pz-grp"><th scope="rowgroup" colspan="5">Sales</th></tr><tr><th scope="row">Leads</th><td>Unlimited</td><td class="pz-hot">Unlimited</td><td>Unlimited</td><td>Unlimited</td></tr><tr><th scope="row">WhatsApp inbox</th><td><span class="pz-y" aria-label="Included">✓</span></td><td class="pz-hot"><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr><th scope="row">Pipeline and analytics</th><td><span class="pz-y" aria-label="Included">✓</span></td><td class="pz-hot"><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr><th scope="row">Hijri calendar</th><td><span class="pz-y" aria-label="Included">✓</span></td><td class="pz-hot"><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr><th scope="row">VAT QR invoices (e-invoicing Phase 1)</th><td><span class="pz-y" aria-label="Included">✓</span></td><td class="pz-hot"><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr><th scope="row">Email, SMS and WhatsApp campaigns</th><td><span class="pz-y" aria-label="Included">✓</span></td><td class="pz-hot"><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr class="pz-grp"><th scope="rowgroup" colspan="5">AI</th></tr><tr><th scope="row">AI lead scoring</th><td><span class="pz-n" aria-label="Not included">—</span></td><td class="pz-hot"><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr><th scope="row">AI WhatsApp replies</th><td>—</td><td class="pz-hot">500/mo</td><td>Higher limit</td><td>Custom</td></tr><tr><th scope="row">Call logs with transcription</th><td><span class="pz-n" aria-label="Not included">—</span></td><td class="pz-hot"><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr><th scope="row">AI lead generation</th><td><span class="pz-n" aria-label="Not included">—</span></td><td class="pz-hot"><span class="pz-n" aria-label="Not included">—</span></td><td><span class="pz-n" aria-label="Not included">—</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr><th scope="row">AI video ads</th><td><span class="pz-n" aria-label="Not included">—</span></td><td class="pz-hot"><span class="pz-n" aria-label="Not included">—</span></td><td><span class="pz-n" aria-label="Not included">—</span></td><td>Metered</td></tr><tr class="pz-grp"><th scope="rowgroup" colspan="5">Data and brand</th></tr><tr><th scope="row">Export PDF / Excel / CSV</th><td><span class="pz-n" aria-label="Not included">—</span></td><td class="pz-hot"><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr><th scope="row">Audit log</th><td><span class="pz-n" aria-label="Not included">—</span></td><td class="pz-hot"><span class="pz-n" aria-label="Not included">—</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr><th scope="row">Client reports</th><td><span class="pz-n" aria-label="Not included">—</span></td><td class="pz-hot"><span class="pz-n" aria-label="Not included">—</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr><th scope="row">White-label per client</th><td><span class="pz-n" aria-label="Not included">—</span></td><td class="pz-hot"><span class="pz-n" aria-label="Not included">—</span></td><td><span class="pz-y" aria-label="Included">✓</span></td><td><span class="pz-y" aria-label="Included">✓</span></td></tr><tr class="pz-grp"><th scope="rowgroup" colspan="5">Support</th></tr><tr><th scope="row">Support</th><td>WhatsApp</td><td class="pz-hot">Priority</td><td>Priority</td><td>SLA</td></tr><tr><th scope="row">Setup and team training</th><td>Optional</td><td class="pz-hot">Optional</td><td>Optional</td><td><span class="pz-y" aria-label="Included">✓</span></td></tr></tbody></table></div>
+    </div>
   </div>
 </section>
 
@@ -2233,7 +2286,79 @@ Object.assign(T.ar, {
   'fq6':'هل يناسب نوع نشاطي؟','fa6':'إذا كان عملاؤك يتواصلون معك قبل الشراء، نعم. العيادات والعقار والمقاولات والوكالات والمعارض ومراكز التدريب وشركات الخدمات تستخدم نفس خط المبيعات بمراحلها وحقولها الخاصة.'
 });
 
+
+// Pricing v2 copy
+Object.assign(T.en, {
+  "price-h2":"One flat price for the whole team.",
+  "price-sub":"Not per seat. Every plan starts with a 14-day free trial, no card needed.",
+  "pz-tm":"Monthly",
+  "pz-ty":"Yearly",
+  "pz-ts":"2 months free",
+  "pz-fA":"For small teams moving off WhatsApp and Excel",
+  "pz-fB":"For growing sales teams that want AI help",
+  "pz-fC":"For agencies running several clients",
+  "pz-fD":"For several branches or a full setup",
+  "pz-pA":"/month",
+  "pz-pB":"/month",
+  "pz-pC":"/month",
+  "pdV":"Custom",
+  "pfA":"<li>3 users, 1 workspace</li><li>Unlimited leads</li><li>WhatsApp inbox</li><li>VAT QR invoices</li>",
+  "pfB":"<li>10 users, everything in Starter</li><li>AI lead scoring</li><li>AI WhatsApp replies (500/mo)</li><li>Call logs with transcription</li>",
+  "pfC":"<li>Unlimited users, everything in Pro</li><li>Unlimited client workspaces</li><li>White-label per client</li><li>Client reports and audit log</li>",
+  "pfD":"<li>Everything in Agency</li><li>AI lead generation</li><li>Full setup and team training</li><li>Support SLA</li>",
+  "pz-bA":"Request a Starter trial",
+  "pz-bB":"Request a Pro trial",
+  "pz-bC":"Request an Agency trial",
+  "pz-bD":"Get a quote on WhatsApp",
+  "pz-nA":"4 short fields. We WhatsApp your login within hours.",
+  "pz-nB":"4 short fields. We WhatsApp your login within hours.",
+  "pz-nC":"4 short fields. We WhatsApp your login within hours.",
+  "pz-nD":"Opens WhatsApp with our team, usually a reply the same day.",
+  "pz-t1":"No card needed for the trial",
+  "pz-t2":"Cancel anytime, no contract",
+  "pz-t3":"Encrypted, each company’s data kept separate",
+  "pz-t4":"Arabic support on WhatsApp",
+  "pz-ch":"Compare every feature",
+  "price-extra":"Optional White-Glove setup: we import your data and set everything up for SAR 1,500, one time.",
+  "pz-table":"<thead><tr><th scope=\"col\">Feature</th><th scope=\"col\">Starter</th><th scope=\"col\" class=\"pz-hot\">Pro</th><th scope=\"col\">Agency</th><th scope=\"col\">Custom</th></tr></thead><tbody><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">Team</th></tr><tr><th scope=\"row\">Users</th><td>3</td><td class=\"pz-hot\">10</td><td>Unlimited</td><td>Unlimited</td></tr><tr><th scope=\"row\">Workspaces</th><td>1</td><td class=\"pz-hot\">1</td><td>Unlimited</td><td>Unlimited</td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">Sales</th></tr><tr><th scope=\"row\">Leads</th><td>Unlimited</td><td class=\"pz-hot\">Unlimited</td><td>Unlimited</td><td>Unlimited</td></tr><tr><th scope=\"row\">WhatsApp inbox</th><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr><th scope=\"row\">Pipeline and analytics</th><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr><th scope=\"row\">Hijri calendar</th><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr><th scope=\"row\">VAT QR invoices (e-invoicing Phase 1)</th><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr><th scope=\"row\">Email, SMS and WhatsApp campaigns</th><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">AI</th></tr><tr><th scope=\"row\">AI lead scoring</th><td><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr><th scope=\"row\">AI WhatsApp replies</th><td>—</td><td class=\"pz-hot\">500/mo</td><td>Higher limit</td><td>Custom</td></tr><tr><th scope=\"row\">Call logs with transcription</th><td><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr><th scope=\"row\">AI lead generation</th><td><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr><th scope=\"row\">AI video ads</th><td><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td>Metered</td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">Data and brand</th></tr><tr><th scope=\"row\">Export PDF / Excel / CSV</th><td><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr><th scope=\"row\">Audit log</th><td><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr><th scope=\"row\">Client reports</th><td><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr><th scope=\"row\">White-label per client</th><td><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"Not included\">—</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">Support</th></tr><tr><th scope=\"row\">Support</th><td>WhatsApp</td><td class=\"pz-hot\">Priority</td><td>Priority</td><td>SLA</td></tr><tr><th scope=\"row\">Setup and team training</th><td>Optional</td><td class=\"pz-hot\">Optional</td><td>Optional</td><td><span class=\"pz-y\" aria-label=\"Included\">✓</span></td></tr></tbody>"
+});
+Object.assign(T.ar, {
+  "price-h2":"سعر واحد ثابت للفريق كله.",
+  "price-sub":"وليس لكل مستخدم. كل باقة تبدأ بتجربة مجانية 14 يوم، بدون بطاقة.",
+  "pz-tm":"شهري",
+  "pz-ty":"سنوي",
+  "pz-ts":"شهرين مجاناً",
+  "pz-fA":"للفرق الصغيرة اللي تبغى تطلع من واتساب وإكسل",
+  "pz-fB":"لفرق المبيعات المتنامية اللي تبغى مساعدة الذكاء الاصطناعي",
+  "pz-fC":"للوكالات اللي تدير أكثر من عميل",
+  "pz-fD":"لتعدد الفروع أو إعداد كامل",
+  "pz-pA":"/شهرياً",
+  "pz-pB":"/شهرياً",
+  "pz-pC":"/شهرياً",
+  "pdV":"حسب احتياجكم",
+  "pfA":"<li>3 مستخدمين، مساحة عمل واحدة</li><li>عملاء بلا حدود</li><li>صندوق واتساب</li><li>فواتير ضريبية برمز QR</li>",
+  "pfB":"<li>10 مستخدمين، وكل مميزات Starter</li><li>تقييم العملاء بالذكاء الاصطناعي</li><li>ردود واتساب AI (500/شهر)</li><li>سجل المكالمات مع التفريغ النصي</li>",
+  "pfC":"<li>مستخدمين بلا حدود، وكل مميزات Pro</li><li>مساحات عمل للعملاء بلا حدود</li><li>علامتك الخاصة لكل عميل</li><li>تقارير العملاء وسجل التدقيق</li>",
+  "pfD":"<li>كل مميزات Agency</li><li>توليد عملاء محتملين بالذكاء الاصطناعي</li><li>إعداد كامل وتدريب الفريق</li><li>اتفاقية مستوى خدمة</li>",
+  "pz-bA":"اطلب تجربة Starter",
+  "pz-bB":"اطلب تجربة Pro",
+  "pz-bC":"اطلب تجربة Agency",
+  "pz-bD":"اطلب عرض سعر على واتساب",
+  "pz-nA":"4 خانات بسيطة، ونرسل لك بيانات الدخول على واتساب خلال ساعات.",
+  "pz-nB":"4 خانات بسيطة، ونرسل لك بيانات الدخول على واتساب خلال ساعات.",
+  "pz-nC":"4 خانات بسيطة، ونرسل لك بيانات الدخول على واتساب خلال ساعات.",
+  "pz-nD":"يفتح محادثة واتساب مع فريقنا، وغالباً نرد في نفس اليوم.",
+  "pz-t1":"بدون بطاقة للتجربة",
+  "pz-t2":"ألغِ في أي وقت، بدون عقد",
+  "pz-t3":"بيانات مشفّرة ومعزولة لكل شركة",
+  "pz-t4":"دعم بالعربي على واتساب",
+  "pz-ch":"قارن كل المميزات",
+  "price-extra":"إعداد White-Glove اختياري: ننقل بياناتك ونجهّز كل شيء مقابل 1,500 ريال مرة واحدة.",
+  "pz-table":"<thead><tr><th scope=\"col\">الميزة</th><th scope=\"col\">Starter</th><th scope=\"col\" class=\"pz-hot\">Pro</th><th scope=\"col\">Agency</th><th scope=\"col\">Custom</th></tr></thead><tbody><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">الفريق</th></tr><tr><th scope=\"row\">المستخدمون</th><td>3</td><td class=\"pz-hot\">10</td><td>بلا حدود</td><td>بلا حدود</td></tr><tr><th scope=\"row\">مساحات العمل</th><td>1</td><td class=\"pz-hot\">1</td><td>بلا حدود</td><td>بلا حدود</td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">المبيعات</th></tr><tr><th scope=\"row\">العملاء المحتملون</th><td>بلا حدود</td><td class=\"pz-hot\">بلا حدود</td><td>بلا حدود</td><td>بلا حدود</td></tr><tr><th scope=\"row\">صندوق واتساب</th><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">خط المبيعات والتحليلات</th><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">التقويم الهجري</th><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">فواتير ضريبية برمز QR (المرحلة الأولى)</th><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">حملات البريد والرسائل والواتساب</th><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">الذكاء الاصطناعي</th></tr><tr><th scope=\"row\">تقييم العملاء بالذكاء الاصطناعي</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">ردود واتساب AI</th><td>—</td><td class=\"pz-hot\">500/شهر</td><td>حد أعلى</td><td>حسب الاتفاق</td></tr><tr><th scope=\"row\">سجل المكالمات مع التفريغ</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">توليد عملاء بالذكاء الاصطناعي</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">إعلانات فيديو AI</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td>حسب الاستخدام</td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">البيانات والعلامة</th></tr><tr><th scope=\"row\">تصدير PDF / Excel / CSV</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">سجل التدقيق</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">تقارير العملاء</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">علامتك الخاصة لكل عميل</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">الدعم</th></tr><tr><th scope=\"row\">الدعم</th><td>واتساب</td><td class=\"pz-hot\">أولوية</td><td>أولوية</td><td>اتفاقية خدمة</td></tr><tr><th scope=\"row\">الإعداد وتدريب الفريق</th><td>اختياري</td><td class=\"pz-hot\">اختياري</td><td>اختياري</td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr></tbody>"
+});
+
 function toggleLang(){
+  setTimeout(function(){ if (window.pzRefresh) window.pzRefresh(); }, 0);
   // Built pages (/ = Arabic, /en/ = English) switch by URL so each language has its own indexable page.
   if (window.NX_PAGE_LANG) {
     const to = lang==='en'?'ar':'en';
@@ -2638,6 +2763,44 @@ async function submitLead(){
   }
   if (en) { Object.keys(T.en).forEach(function(id){ const el = document.getElementById(id); if (el) el.innerHTML = T.en[id]; }); return; }
   toggleLang();
+})();
+</script>
+<script>
+/* Pricing: monthly / yearly toggle. Yearly = 10 months price (2 months free). */
+(function(){
+  var root = document.getElementById('pricing'); if (!root) return;
+  var bill = 'm';
+  var TXT = {
+    en: { m: 'Flat price for the whole team, billed monthly.', y: function(t,s){ return 'SAR ' + t + ' billed yearly. <b>You save SAR ' + s + '.</b>'; }, custom: 'Priced for your branches and setup.' },
+    ar: { m: 'سعر ثابت للفريق كله، يُدفع شهرياً.', y: function(t,s){ return t + ' ريال تُدفع سنوياً. <b>توفّر ' + s + ' ريال.</b>'; }, custom: 'سعر حسب فروعكم واحتياجكم.' }
+  };
+  function L(){ var l = (window.NX_PAGE_LANG || (typeof lang !== 'undefined' ? lang : document.documentElement.lang) || 'en'); return l === 'ar' ? 'ar' : 'en'; }
+  function fmt(n){ return Number(n).toLocaleString('en-US'); }
+  function notes(){
+    var t = TXT[L()];
+    root.querySelectorAll('[data-bill-note]').forEach(function(el){
+      var k = el.getAttribute('data-bill-note');
+      if (k === 'custom') { el.textContent = t.custom; return; }
+      var m = Number(el.getAttribute('data-m-price'));
+      el.innerHTML = bill === 'm' ? t.m : t.y(fmt(m * 10), fmt(m * 2));
+    });
+  }
+  function set(b, animate){
+    bill = b;
+    var tg = root.querySelector('.pz-toggle'); tg.setAttribute('data-bill', b);
+    tg.querySelectorAll('.pz-tg').forEach(function(x){ x.setAttribute('aria-pressed', String(x.getAttribute('data-bill') === b)); });
+    root.querySelectorAll('.pz-amt[data-m]').forEach(function(a){
+      var v = a.getAttribute(b === 'm' ? 'data-m' : 'data-y');
+      if (!animate || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { a.textContent = v; return; }
+      a.classList.add('pz-swap');
+      setTimeout(function(){ a.textContent = v; a.classList.remove('pz-swap'); }, 160);
+    });
+    notes();
+  }
+  root.querySelectorAll('.pz-tg').forEach(function(x){ x.addEventListener('click', function(){ set(x.getAttribute('data-bill'), true); }); });
+  window.pzPlan = function(key){ return bill === 'y' ? key + '-yearly' : key; };
+  window.pzRefresh = notes;
+  set('m', false);
 })();
 </script>
 <script src="/consent.js" defer></script>
