@@ -1131,6 +1131,41 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
 .hero-nums{background:rgba(255,255,255,0.05);-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);border-color:rgba(255,255,255,0.1)}
 .lead-overlay{background:rgba(4,7,14,0.55);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2)}
 @media (prefers-reduced-motion:reduce){.nx-cta:hover .nx-plane{animation:none}}
+
+/* ═══ v3: real screens, calmer page ═══ */
+.reveal, .reveal.in { opacity:1 !important; transform:none !important; transition:none !important; }
+.hero { min-height:0; padding:132px 24px 44px; }
+.hero h1, .hero-story, .hero-btns { animation:none !important; }
+.hero h1 em { background:none; -webkit-background-clip:border-box; background-clip:border-box; -webkit-text-fill-color:currentColor; color:#7fb0ff; }
+.hero-lines { display:none; }
+.hero-facts { margin-top:18px; font-size:14px; color:var(--text2); position:relative; }
+.nav-logo-icon { overflow:hidden; background:#2563eb !important; box-shadow:none !important; }
+.nav-logo-icon svg { width:100%; height:100%; display:block; }
+.nav-logo-text { font-weight:700; }
+.tour-section { padding:8px 24px 84px; position:relative; }
+.tour-inner { max-width:1120px; margin:0 auto; }
+.tour-tabs { display:flex; justify-content:center; gap:6px; flex-wrap:wrap; margin-bottom:18px; }
+.tour-tab { font-family:inherit; font-size:14px; font-weight:500; color:var(--text2); background:transparent; border:1px solid transparent; border-radius:99px; padding:8px 16px; cursor:pointer; }
+.tour-tab:hover { color:#fff; }
+.tour-tab.on { color:#fff; background:rgba(255,255,255,0.08); border-color:rgba(255,255,255,0.14); }
+.tour-tab:focus-visible { outline:2px solid #7fb0ff; outline-offset:2px; }
+.tour-frame { border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.14); background:#f5f7fa; box-shadow:0 30px 80px rgba(0,0,0,0.45); }
+.tour-frame img { display:block; width:100%; height:auto; }
+.tour-phones { display:flex; justify-content:center; gap:28px; flex-wrap:wrap; }
+.tour-phone { width:min(280px,42vw); border-radius:30px; overflow:hidden; border:6px solid #1b2438; background:#f5f7fa; box-shadow:0 24px 60px rgba(0,0,0,0.45); }
+.tour-phone img { display:block; width:100%; height:auto; }
+.tour-phone-solo { margin:0 auto; width:min(300px,78vw); }
+.tour-cap { text-align:center; font-size:15px; color:var(--text2); margin:18px auto 0; max-width:640px; line-height:1.6; }
+.tour-note { text-align:center; font-size:12.5px; color:#737f96; margin-top:10px; }
+.pain-card { padding-top:26px; }
+.footer-topics { margin-top:10px; opacity:.9; }
+.hero h1 { letter-spacing:-0.025em !important; }
+body.ar .hero h1 { letter-spacing:0 !important; }
+.cta-section { background:#1f4fd6 !important; }
+.btn-main, .nav-demo, .price-card .pz-btn.primary { background:#2563eb !important; background-image:none !important; box-shadow:0 1px 2px rgba(0,0,0,0.25) !important; }
+.btn-main:hover, .nav-demo:hover { background:#1d4fd8 !important; transform:none !important; }
+[class*="eyebrow"] { text-transform:none !important; letter-spacing:0 !important; font-size:14px !important; font-weight:600 !important; }
+@media (max-width:640px) { .hero { padding:104px 20px 32px; } .tour-section { padding:0 14px 56px; } .tour-tab { font-size:13px; padding:7px 12px; } .tour-frame { border-radius:10px; } }
 </style>
 </head>
 <body>
@@ -1143,7 +1178,7 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
 <!-- NAV -->
 <nav>
   <a href="#" class="nav-logo">
-    <div class="nav-logo-icon">N</div>
+    <div class="nav-logo-icon"><svg viewBox="0 0 512 512" aria-hidden="true"><g transform="translate(256 256) scale(1.25) translate(-256 -256)"><polyline points="170,362 170,150 342,362 342,248" fill="none" stroke="#fff" stroke-width="54" stroke-linejoin="round" stroke-linecap="round"/><circle cx="342" cy="156" r="31" fill="#fff" fill-opacity=".7"/></g></svg></div>
     <span class="nav-logo-text">NexCRM</span>
   </a>
   <div class="nav-right">
@@ -1151,7 +1186,7 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
       <span id="book-text">Book a Demo</span>
     </a>
-    <button class="nav-lang" onclick="toggleLang()" id="lang-btn">🇸🇦 عربي</button>
+    <button class="nav-lang" onclick="toggleLang()" id="lang-btn">عربي</button>
     <a href="#pricing" onclick="openLeadModal(event,'trial')" class="nav-demo" id="nav-cta"><span class="cta-long">Start Free Trial →</span><span class="cta-short">Try Free →</span></a>
   </div>
 </nav>
@@ -1160,11 +1195,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
 <section class="hero">
   <div class="hero-mesh"></div>
   <div class="hero-lines"></div>
-
-  <div class="hero-pill">
-    <span class="hero-pill-dot"></span>
-    <span id="hero-badge">🇸🇦 Built for Saudi Business</span>
-  </div>
 
   <h1 id="hero-h1">Stop losing customers<br/><em>to a slow reply.</em></h1>
 
@@ -1181,413 +1211,42 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
     </a>
   </div>
 
-  <div class="hero-nums">
-    <div class="hero-num">
-      <span class="hero-num-val" id="n1">14d</span>
-      <span class="hero-num-label" id="n1l">Full free trial — no card</span>
-    </div>
-    <div class="hero-num">
-      <span class="hero-num-val" id="n2">Arabic</span>
-      <span class="hero-num-label" id="n2l">RTL-first design</span>
-    </div>
-    <div class="hero-num">
-      <span class="hero-num-val" id="n3">VAT</span>
-      <span class="hero-num-label" id="n3l">VAT invoices built-in</span>
-    </div>
-    <div class="hero-num">
-      <span class="hero-num-val" id="n4">AI</span>
-      <span class="hero-num-label" id="n4l">WhatsApp reply generator</span>
-    </div>
-  </div>
+  <p class="hero-facts" id="hero-facts">14-day free trial, no card needed. Arabic and English.</p>
+
 </section>
 
 
-<!-- ANIMATED DEMO -->
-<div class="ademo-section">
-  <div class="ademo-label reveal">
-    <span>Live Platform Demo — Plays automatically</span>
-  </div>
-  <div class="ademo-wrap reveal">
-    <!-- Browser chrome -->
-    <div class="ademo-topbar">
-      <div class="ademo-dot" style="background:#ef4444"></div>
-      <div class="ademo-dot" style="background:#f59e0b"></div>
-      <div class="ademo-dot" style="background:#22c55e"></div>
-      <div class="ademo-urlbar">NexCRM &nbsp;·&nbsp; Al Nokhba Co. — Dashboard</div>
+<!-- PRODUCT TOUR: real screens, sample data -->
+<section class="tour-section" id="product">
+  <div class="tour-inner">
+    <div class="tour-tabs" role="tablist" aria-label="Product screens">
+      <button type="button" class="tour-tab on" role="tab" aria-selected="true" data-tour="1" id="tour-t1">Dashboard</button>
+      <button type="button" class="tour-tab" role="tab" aria-selected="false" data-tour="2" id="tour-t2">Leads</button>
+      <button type="button" class="tour-tab" role="tab" aria-selected="false" data-tour="3" id="tour-t3">Pipeline</button>
+      <button type="button" class="tour-tab" role="tab" aria-selected="false" data-tour="4" id="tour-t4">On your phone</button>
     </div>
-    <div class="ademo-chrome">
-      <!-- Sidebar nav -->
-      <div class="ademo-sidebar">
-        <div class="ademo-nav-label">Main</div>
-        <div class="ademo-nav-item" id="dnav-dash">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-          Dashboard
-        </div>
-        <div class="ademo-nav-item" id="dnav-leads">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          Leads
-        </div>
-        <div class="ademo-nav-item" id="dnav-pipe">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-          Pipeline
-        </div>
-        <div class="ademo-nav-item" id="dnav-wa">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          WhatsApp
-        </div>
-        <div class="ademo-nav-label">Marketing</div>
-        <div class="ademo-nav-item" id="dnav-inv">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-          Invoices
-        </div>
-        <div class="ademo-nav-item" id="dnav-analytics">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-          Analytics
-        </div>
-        <div class="ademo-nav-label">Clients</div>
-        <div class="ademo-nav-item" id="dnav-clients">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M8 21V10M16 21V10M2 10h20"/></svg>
-          Multi-Client
-        </div>
+    <div class="tour-panel" data-panel="1">
+      <div class="tour-frame"><img src="shot-dashboard-en.webp" data-src-en="shot-dashboard-en.webp" data-src-ar="shot-dashboard-ar.webp" width="2000" height="1250" alt="NexCRM dashboard: totals, leads by stage, monthly performance and lead sources" data-alt-id="tour-a1" fetchpriority="high" decoding="async"/></div>
+      <p class="tour-cap" id="tour-c1">Dashboard. Today's numbers, every lead by stage, and who hasn't been contacted yet.</p>
+    </div>
+    <div class="tour-panel" data-panel="2" hidden>
+      <div class="tour-frame"><img src="shot-leads-en.webp" data-src-en="shot-leads-en.webp" data-src-ar="shot-leads-ar.webp" width="2000" height="1250" alt="NexCRM leads list with phone, source, status, value and owner for each lead" data-alt-id="tour-a2" loading="lazy" decoding="async"/></div>
+      <p class="tour-cap" id="tour-c2">Leads. Every enquiry with its source, owner and value. One tap opens WhatsApp.</p>
+    </div>
+    <div class="tour-panel" data-panel="3" hidden>
+      <div class="tour-frame"><img src="shot-pipeline-en.webp" data-src-en="shot-pipeline-en.webp" data-src-ar="shot-pipeline-ar.webp" width="2000" height="1250" alt="NexCRM sales pipeline board with a column for each stage and its total value" data-alt-id="tour-a3" loading="lazy" decoding="async"/></div>
+      <p class="tour-cap" id="tour-c3">Pipeline. Move a deal from New to Converted and see the value sitting in each stage.</p>
+    </div>
+    <div class="tour-panel" data-panel="4" hidden>
+      <div class="tour-phones">
+        <div class="tour-phone"><img src="shot-dashboard-phone-en.webp" data-src-en="shot-dashboard-phone-en.webp" data-src-ar="shot-dashboard-phone-ar.webp" width="780" height="1600" alt="NexCRM dashboard on a phone" data-alt-id="tour-a4" loading="lazy" decoding="async"/></div>
+        <div class="tour-phone"><img src="shot-pipeline-phone-en.webp" data-src-en="shot-pipeline-phone-en.webp" data-src-ar="shot-pipeline-phone-ar.webp" width="780" height="1600" alt="NexCRM pipeline on a phone" data-alt-id="tour-a5" loading="lazy" decoding="async"/></div>
       </div>
-
-      <!-- Main area with scenes -->
-      <div class="ademo-main" id="ademo-main" style="min-height:520px">
-
-        <!-- SCENE 1: Lead arrives -->
-        <div class="ademo-scene" id="scene-1">
-          <div class="ademo-stats">
-            <div class="ademo-stat" id="s1-stat1"><div class="ademo-stat-l">Total Leads</div><div class="ademo-stat-v" style="color:#60a5fa" id="s1-leads">24</div></div>
-            <div class="ademo-stat"><div class="ademo-stat-l">Pipeline SAR</div><div class="ademo-stat-v" style="color:#a78bfa">847K</div></div>
-            <div class="ademo-stat"><div class="ademo-stat-l">Conversion</div><div class="ademo-stat-v" style="color:#34d399">31%</div></div>
-            <div class="ademo-stat"><div class="ademo-stat-l">AI Avg Score</div><div class="ademo-stat-v" style="color:#fbbf24">7.4</div></div>
-          </div>
-          <div class="ademo-table">
-            <div class="ademo-th"><span>Name</span><span>Source</span><span>Status</span><span>Score</span><span>Action</span></div>
-            <div class="ademo-tr"><span class="ademo-name">Sara Al-Mutairi</span><span style="color:#f472b6;font-size:10px">Instagram</span><span><span class="ap ap-won">Closed</span></span><span style="color:#34d399;font-weight:700;font-size:13px">9.1</span><span style="color:#4a5568;font-size:10px">Done</span></div>
-            <div class="ademo-tr"><span class="ademo-name">Khalid Al-Dosari</span><span style="color:#fbbf24;font-size:10px">Snapchat</span><span><span class="ap ap-warm">Warm</span></span><span style="color:#fbbf24;font-weight:700;font-size:13px">7.8</span><span style="color:#60a5fa;font-size:10px">Reply</span></div>
-            <div class="ademo-tr" id="s1-newrow" style="display:none"></div>
-          </div>
-          <!-- notification -->
-          <div class="ademo-toast" id="s1-toast">
-            <div class="ademo-toast-icon" style="background:rgba(37,211,102,0.1);border:1px solid rgba(37,211,102,0.2)">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-            </div>
-            <div>
-              <div class="ademo-toast-title">New Lead — Snapchat</div>
-              <div class="ademo-toast-body">فهد السبيعي · Quote request</div>
-              <div class="ademo-toast-time">Just now · AI scoring...</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- SCENE 2: AI Scoring -->
-        <div class="ademo-scene" id="scene-2">
-          <div class="ademo-stats">
-            <div class="ademo-stat ademo-stat lit"><div class="ademo-stat-l">Total Leads</div><div class="ademo-stat-v" style="color:#60a5fa">25</div></div>
-            <div class="ademo-stat"><div class="ademo-stat-l">Pipeline SAR</div><div class="ademo-stat-v" style="color:#a78bfa">847K</div></div>
-            <div class="ademo-stat"><div class="ademo-stat-l">Conversion</div><div class="ademo-stat-v" style="color:#34d399">31%</div></div>
-            <div class="ademo-stat ademo-stat lit"><div class="ademo-stat-l">AI Avg Score</div><div class="ademo-stat-v" style="color:#fbbf24">7.8</div></div>
-          </div>
-          <div class="ademo-ai-box">
-            <div class="ademo-ai-head">
-              <div class="ademo-ai-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
-              </div>
-              <div>
-                <div class="ademo-ai-title">AI Analysis</div>
-                <div class="ademo-ai-sub">فهد السبيعي — New Lead from Snapchat</div>
-              </div>
-            </div>
-            <div class="ademo-ai-body">
-              <div class="ademo-ai-score-row">
-                <div class="ademo-ai-badge" id="s2-score">8.4</div>
-                <div class="ademo-ai-bar-wrap">
-                  <div class="ademo-ai-bar-label">Lead Score — High Intent</div>
-                  <div class="ademo-ai-bar"><div class="ademo-ai-bar-fill" id="s2-fill"></div></div>
-                </div>
-              </div>
-              <div class="ademo-ai-note">High intent buyer. Responded within 2 minutes. Asked about pricing and availability. Recommended: send personalized offer immediately.</div>
-              <div style="display:flex;gap:6px;flex-wrap:wrap">
-                <span style="background:rgba(52,211,153,0.1);border:1px solid rgba(52,211,153,0.2);color:#34d399;padding:3px 9px;border-radius:100px;font-size:10px;font-weight:600">Fast responder</span>
-                <span style="background:rgba(37,99,235,0.1);border:1px solid rgba(37,99,235,0.2);color:#93c5fd;padding:3px 9px;border-radius:100px;font-size:10px;font-weight:600">High budget signals</span>
-                <span style="background:rgba(251,191,36,0.1);border:1px solid rgba(251,191,36,0.2);color:#fbbf24;padding:3px 9px;border-radius:100px;font-size:10px;font-weight:600">Ready to buy</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- SCENE 3: WhatsApp AI Reply -->
-        <div class="ademo-scene" id="scene-3">
-          <div class="ademo-ai-box" style="flex:1">
-            <div class="ademo-ai-head">
-              <div class="ademo-ai-icon" style="background:linear-gradient(135deg,#25d366,#16a34a)">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-              </div>
-              <div>
-                <div class="ademo-ai-title">WhatsApp AI Reply</div>
-                <div class="ademo-ai-sub">Generating personalized Arabic message...</div>
-              </div>
-            </div>
-            <div class="ademo-ai-body">
-              <div class="ademo-ai-note" style="margin-bottom:4px">Lead: فهد السبيعي · Snapchat · Score 8.4/10 · Interested in: Annual service contract</div>
-              <div class="ademo-ai-reply" id="s3-reply"></div>
-              <div style="display:flex;gap:8px">
-                <button class="ademo-ai-btn" id="s3-btn" style="background:linear-gradient(135deg,#25d366,#16a34a)">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-                  Send via WhatsApp
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- SCENE 4: Pipeline -->
-        <div class="ademo-scene" id="scene-4">
-          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:4px;flex-shrink:0">
-            <div style="font-size:13px;font-weight:700;color:#e2e8f0">Sales Pipeline</div>
-            <div style="font-size:12px;color:#34d399;font-weight:600">SAR 1.2M total</div>
-          </div>
-          <div class="ademo-pipeline">
-            <div class="ademo-col">
-              <div class="ademo-col-head">New <span class="ademo-col-count">3</span></div>
-              <div class="ademo-deal"><div class="ademo-deal-name">فهد السبيعي</div><div class="ademo-deal-val">Service contract · <span>SAR 280K</span></div></div>
-              <div class="ademo-deal"><div class="ademo-deal-name">Amal Hassan</div><div class="ademo-deal-val">Camry · <span>SAR 95K</span></div></div>
-            </div>
-            <div class="ademo-col">
-              <div class="ademo-col-head">Contacted <span class="ademo-col-count">4</span></div>
-              <div class="ademo-deal"><div class="ademo-deal-name">محمد العتيبي</div><div class="ademo-deal-val">Prado · <span>SAR 220K</span></div></div>
-              <div class="ademo-deal"><div class="ademo-deal-name">Reem Al-Ghamdi</div><div class="ademo-deal-val">Patrol · <span>SAR 310K</span></div></div>
-            </div>
-            <div class="ademo-col">
-              <div class="ademo-col-head">Negotiating <span class="ademo-col-count">2</span></div>
-              <div class="ademo-deal" id="s4-deal"><div class="ademo-deal-name">Khalid Al-Dosari</div><div class="ademo-deal-val">GX · <span>SAR 175K</span></div></div>
-            </div>
-            <div class="ademo-col" id="s4-won-col">
-              <div class="ademo-col-head" style="color:#34d399">Won <span class="ademo-col-count" id="s4-won-count">2</span></div>
-              <div class="ademo-deal won-row"><div class="ademo-deal-name">Sara Al-Mutairi</div><div class="ademo-deal-val">Civic · <span>SAR 88K</span></div></div>
-              <div class="ademo-deal won-row" id="s4-new-won" style="display:none"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- SCENE 5: Invoice -->
-        <div class="ademo-scene" id="scene-5">
-          <div style="font-size:13px;font-weight:700;color:#e2e8f0;margin-bottom:4px;flex-shrink:0;display:flex;align-items:center;gap:8px">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            ZATCA VAT Invoice — Auto Generated
-          </div>
-          <div class="ademo-invoice">
-            <div class="ademo-inv-head">
-              <div>
-                <div class="ademo-inv-title">INV-2026-047</div>
-                <div style="font-size:10px;color:#4a5568;margin-top:2px">Khalid Al-Dosari · Service contract</div>
-              </div>
-              <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
-                <div class="ademo-inv-badge" id="s5-badge">Generating...</div>
-                <div class="ademo-inv-qr" id="s5-qr">
-                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#374151" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h.01M14 17h.01M17 14h.01M17 17h.01M20 14h.01M20 17h.01M20 20h.01M17 20h.01M14 20h.01"/></svg>
-                </div>
-              </div>
-            </div>
-            <div class="ademo-inv-row"><span class="ademo-inv-label">Seller</span><span class="ademo-inv-val">شركة النخبة — الرياض</span></div>
-            <div class="ademo-inv-row"><span class="ademo-inv-label">Item</span><span class="ademo-inv-val">Annual service contract 2026</span></div>
-            <div class="ademo-inv-row"><span class="ademo-inv-label">Subtotal</span><span class="ademo-inv-val" id="s5-sub">—</span></div>
-            <div class="ademo-inv-row"><span class="ademo-inv-label">VAT (15%)</span><span class="ademo-inv-val" id="s5-vat">—</span></div>
-            <div class="ademo-inv-row"><span class="ademo-inv-label" style="font-weight:700;color:#e2e8f0">Total</span><span class="ademo-inv-val green" id="s5-total">—</span></div>
-          </div>
-        </div>
-
-        <!-- SCENE 6: Analytics -->
-        <div class="ademo-scene" id="scene-6">
-          <div style="font-size:13px;font-weight:700;color:#e2e8f0;margin-bottom:4px;flex-shrink:0;display:flex;align-items:center;gap:8px">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-            Analytics — Lead Sources
-          </div>
-          <div style="display:flex;gap:12px;flex:1">
-            <div class="ademo-chart-bars" style="flex:1.2">
-              <div class="ademo-bar" id="b1" style="height:0%;background:linear-gradient(180deg,#f59e0b,#d97706)"><span class="ademo-bar-label">Jan</span></div>
-              <div class="ademo-bar" id="b2" style="height:0%;background:linear-gradient(180deg,#3b82f6,#2563eb)"><span class="ademo-bar-label">Feb</span></div>
-              <div class="ademo-bar" id="b3" style="height:0%;background:linear-gradient(180deg,#8b5cf6,#6d28d9)"><span class="ademo-bar-label">Mar</span></div>
-              <div class="ademo-bar" id="b4" style="height:0%;background:linear-gradient(180deg,#10b981,#059669)"><span class="ademo-bar-label">Apr</span></div>
-              <div class="ademo-bar" id="b5" style="height:0%;background:linear-gradient(180deg,#f472b6,#ec4899)"><span class="ademo-bar-label">May</span></div>
-              <div class="ademo-bar" id="b6" style="height:0%;background:linear-gradient(180deg,#60a5fa,#3b82f6)"><span class="ademo-bar-label">Jun</span></div>
-            </div>
-            <div class="ademo-sources" style="flex:1;padding-top:4px">
-              <div style="font-size:10px;color:#374151;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:6px">By Platform</div>
-              <div class="ademo-source-row"><span class="ademo-source-name" style="color:#f472b6">Instagram</span><div class="ademo-source-bar"><div class="ademo-source-fill" id="sf1" style="background:#ec4899"></div></div><span class="ademo-source-pct">38%</span></div>
-              <div class="ademo-source-row"><span class="ademo-source-name" style="color:#fbbf24">Snapchat</span><div class="ademo-source-bar"><div class="ademo-source-fill" id="sf2" style="background:#f59e0b"></div></div><span class="ademo-source-pct">29%</span></div>
-              <div class="ademo-source-row"><span class="ademo-source-name" style="color:#f87171">TikTok</span><div class="ademo-source-bar"><div class="ademo-source-fill" id="sf3" style="background:#ef4444"></div></div><span class="ademo-source-pct">21%</span></div>
-              <div class="ademo-source-row"><span class="ademo-source-name" style="color:#34d399">WhatsApp</span><div class="ademo-source-bar"><div class="ademo-source-fill" id="sf4" style="background:#25d366"></div></div><span class="ademo-source-pct">12%</span></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- SCENE 7: Multi-client -->
-        <div class="ademo-scene" id="scene-7">
-          <div style="font-size:13px;font-weight:700;color:#e2e8f0;margin-bottom:8px;flex-shrink:0;display:flex;align-items:center;gap:8px">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M8 21V10M16 21V10M2 10h20"/></svg>
-            Multi-Client Workspaces
-          </div>
-          <div class="ademo-clients">
-            <div class="ademo-client-row" id="cl1">
-              <div class="ademo-client-av" style="background:linear-gradient(135deg,#c8860a,#f59e0b)">م</div>
-              <div><div class="ademo-client-name">عيادات النخبة</div><div class="ademo-client-meta">Clinics · 47 leads this month</div></div>
-              <div class="ademo-client-stats"><div class="ademo-client-leads">47 leads</div><div class="ademo-client-conv">34% conversion</div></div>
-            </div>
-            <div class="ademo-client-row" id="cl2">
-              <div class="ademo-client-av" style="background:linear-gradient(135deg,#2563eb,#4f46e5)">R</div>
-              <div><div class="ademo-client-name">وكالة أفق</div><div class="ademo-client-meta">Marketing Agency · 83 leads</div></div>
-              <div class="ademo-client-stats"><div class="ademo-client-leads">83 leads</div><div class="ademo-client-conv">28% conversion</div></div>
-            </div>
-            <div class="ademo-client-row" id="cl3">
-              <div class="ademo-client-av" style="background:linear-gradient(135deg,#d97706,#f59e0b)">H</div>
-              <div><div class="ademo-client-name">دار العقار</div><div class="ademo-client-meta">Real Estate · 31 leads</div></div>
-              <div class="ademo-client-stats"><div class="ademo-client-leads">31 leads</div><div class="ademo-client-conv">41% conversion</div></div>
-            </div>
-            <div class="ademo-client-row" id="cl4">
-              <div class="ademo-client-av" style="background:linear-gradient(135deg,#16a34a,#15803d)">W</div>
-              <div><div class="ademo-client-name">مكتب الرؤية</div><div class="ademo-client-meta">Consulting · 19 leads</div></div>
-              <div class="ademo-client-stats"><div class="ademo-client-leads">19 leads</div><div class="ademo-client-conv">52% conversion</div></div>
-            </div>
-          </div>
-        </div>
-
-
-        <!-- SCENE 8: Call Logs -->
-        <div class="ademo-scene" id="scene-8">
-          <div style="font-size:13px;font-weight:700;color:#e2e8f0;margin-bottom:8px;flex-shrink:0;display:flex;align-items:center;gap:8px">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-            Call Logs — Auto Captured via Twilio
-          </div>
-          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px">
-            <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:8px;text-align:center">
-              <div style="font-size:16px;font-weight:800;color:#e2e8f0;font-family:'IBM Plex Sans',sans-serif" id="s8-total">0</div>
-              <div style="font-size:9px;color:#4a5568;margin-top:2px">Total</div>
-            </div>
-            <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:8px;text-align:center">
-              <div style="font-size:16px;font-weight:800;color:#f87171;font-family:'IBM Plex Sans',sans-serif" id="s8-missed">0</div>
-              <div style="font-size:9px;color:#4a5568;margin-top:2px">Missed</div>
-            </div>
-            <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:8px;text-align:center">
-              <div style="font-size:16px;font-weight:800;color:#e2e8f0;font-family:'IBM Plex Sans',sans-serif" id="s8-avg">0m</div>
-              <div style="font-size:9px;color:#4a5568;margin-top:2px">Avg</div>
-            </div>
-            <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:8px;text-align:center">
-              <div style="font-size:16px;font-weight:800;color:#60a5fa;font-family:'IBM Plex Sans',sans-serif" id="s8-trans">0</div>
-              <div style="font-size:9px;color:#4a5568;margin-top:2px">Transcribed</div>
-            </div>
-          </div>
-          <div id="s8-calls" style="display:flex;flex-direction:column;gap:0"></div>
-        </div>
-
-        <!-- SCENE 9: Export -->
-        <div class="ademo-scene" id="scene-9">
-          <div style="font-size:13px;font-weight:700;color:#e2e8f0;margin-bottom:8px;flex-shrink:0;display:flex;align-items:center;gap:8px">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Export Call Logs — PDF, Excel, CSV
-          </div>
-          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px">
-            <div style="font-size:11px;color:#6b7280">12 calls · All types</div>
-            <div style="background:rgba(37,99,235,0.12);border:1px solid rgba(37,99,235,0.3);color:#93c5fd;padding:5px 12px;border-radius:7px;font-size:11px;font-weight:700">↓ Export ▾</div>
-          </div>
-          <div id="s9-menu" style="background:#0d1628;border:2px solid #2563eb;border-radius:12px;padding:6px;opacity:0;transform:translateY(-8px);transition:all 0.35s cubic-bezier(0.16,1,0.3,1)">
-            <div id="s9-opt1" style="display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:8px;transition:background 0.2s">
-              <div style="width:30px;height:30px;background:#16a34a;border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:800">CSV</div>
-              <span style="font-size:12px;font-weight:600;color:#e2e8f0">Export as CSV</span>
-            </div>
-            <div id="s9-opt2" style="display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:8px;transition:background 0.2s">
-              <div style="width:30px;height:30px;background:#22c55e;border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:800">XLS</div>
-              <span style="font-size:12px;font-weight:600;color:#e2e8f0">Export as Excel</span>
-            </div>
-            <div style="height:1px;background:rgba(255,255,255,0.07);margin:4px 0"></div>
-            <div id="s9-opt3" style="display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:8px;transition:background 0.2s">
-              <div style="width:30px;height:30px;background:#dc2626;border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:800">PDF</div>
-              <span style="font-size:12px;font-weight:600;color:#e2e8f0">Export as PDF</span>
-            </div>
-          </div>
-          <div id="s9-done" style="display:none;margin-top:10px;background:rgba(52,211,153,0.08);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px;font-size:12px;color:#34d399;text-align:center">
-            ✅ PDF Report ready — branded with stats, ready to share with your client
-          </div>
-        </div>
-
-        <!-- SCENE 10: Port Number -->
-        <div class="ademo-scene" id="scene-10">
-          <div style="font-size:13px;font-weight:700;color:#e2e8f0;margin-bottom:10px;flex-shrink:0;display:flex;align-items:center;gap:8px">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
-            Port Your Zain / STC / Mobily Number to NexCRM
-          </div>
-          <div style="position:relative;padding-left:22px">
-            <div style="position:absolute;left:11px;top:4px;bottom:4px;width:2px;background:linear-gradient(to bottom,#2563eb,#8b5cf6,#f59e0b,#16a34a)"></div>
-            <div id="s10-s1" style="display:flex;gap:10px;margin-bottom:14px;opacity:0;transform:translateX(-10px);transition:all 0.4s cubic-bezier(0.16,1,0.3,1)">
-              <div style="width:28px;height:28px;border-radius:7px;background:linear-gradient(135deg,#2563eb,#4f46e5);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;color:#fff;flex-shrink:0">1</div>
-              <div><div style="font-size:12px;font-weight:700;color:#e2e8f0;margin-bottom:3px">Call Your Provider</div><div style="font-size:11px;color:#6b7280;line-height:1.5">STC: 900 &nbsp;·&nbsp; Zain: 959 &nbsp;·&nbsp; Mobily: 1100<br>Ask for your <strong style="color:#93c5fd">port-out authorization code</strong></div></div>
-            </div>
-            <div id="s10-s2" style="display:flex;gap:10px;margin-bottom:14px;opacity:0;transform:translateX(-10px);transition:all 0.4s cubic-bezier(0.16,1,0.3,1)">
-              <div style="width:28px;height:28px;border-radius:7px;background:linear-gradient(135deg,#8b5cf6,#4f46e5);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;color:#fff;flex-shrink:0">2</div>
-              <div><div style="font-size:12px;font-weight:700;color:#e2e8f0;margin-bottom:3px">Submit Port Request to Twilio</div><div style="font-size:11px;color:#6b7280;line-height:1.5">Phone Numbers → Port & Host → Start a Port<br>Enter your +966 number with the code</div></div>
-            </div>
-            <div id="s10-s3" style="display:flex;gap:10px;margin-bottom:14px;opacity:0;transform:translateX(-10px);transition:all 0.4s cubic-bezier(0.16,1,0.3,1)">
-              <div style="width:28px;height:28px;border-radius:7px;background:linear-gradient(135deg,#f59e0b,#d97706);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;color:#fff;flex-shrink:0">3</div>
-              <div><div style="font-size:12px;font-weight:700;color:#e2e8f0;margin-bottom:3px">Wait 4–6 Weeks</div><div style="font-size:11px;color:#6b7280;line-height:1.5">Twilio & your provider talk behind the scenes<br>Cost: ~50–100 SAR one-time</div></div>
-            </div>
-            <div id="s10-s4" style="display:flex;gap:10px;opacity:0;transform:translateX(-10px);transition:all 0.4s cubic-bezier(0.16,1,0.3,1)">
-              <div style="width:28px;height:28px;border-radius:7px;background:linear-gradient(135deg,#16a34a,#15803d);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;color:#fff;flex-shrink:0">✓</div>
-              <div><div style="font-size:12px;font-weight:700;color:#34d399;margin-bottom:3px">Number Ported — Paste in NexCRM</div><div style="font-size:11px;color:#6b7280;line-height:1.5">Same number. Same customers.<br>Now every call auto-logs with transcript.</div></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- SCENE 11: AI Video Ad Generator -->
-        <div class="ademo-scene" id="scene-11">
-          <div style="font-size:13px;font-weight:700;color:#e2e8f0;margin-bottom:10px;flex-shrink:0;display:flex;align-items:center;gap:8px">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="14.5" height="11" rx="2"/><path d="M16.5 9.3l5-3v9.4l-5-3z"/></svg>
-            AI Video Ad Generator
-          </div>
-          <div style="display:flex;gap:14px;flex:1;min-height:0">
-            <div style="flex:1;display:flex;flex-direction:column;gap:10px;min-width:0">
-              <div style="background:#0d1628;border:1px solid rgba(255,255,255,0.08);border-radius:10px;padding:10px 12px">
-                <div style="font-size:9px;color:#4a5568;text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px">Prompt</div>
-                <div id="s11-prompt" style="font-size:12px;color:#e2e8f0;min-height:34px;line-height:1.5"></div>
-              </div>
-              <div style="display:flex;flex-direction:column;gap:8px">
-                <div class="s11-step" id="s11-st1"><span class="s11-dot"></span>Generating video from photo</div>
-                <div class="s11-step" id="s11-st2"><span class="s11-dot"></span>Writing Arabic voiceover script</div>
-                <div class="s11-step" id="s11-st3"><span class="s11-dot"></span>Syncing lips to audio</div>
-              </div>
-            </div>
-            <div style="flex:0 0 104px;position:relative">
-              <div style="width:104px;height:100%;min-height:148px;border-radius:12px;background:linear-gradient(160deg,#1a1030,#2b1140);border:1px solid rgba(244,114,182,0.25);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden">
-                <div id="s11-play" style="width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .4s">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
-                </div>
-                <div id="s11-ready" style="position:absolute;bottom:6px;left:6px;right:6px;background:rgba(52,211,153,0.15);border:1px solid rgba(52,211,153,0.3);border-radius:6px;padding:3px 4px;font-size:8.5px;color:#34d399;text-align:center;opacity:0;transition:opacity .4s">Ready to post ✓</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="ademo-progress-bar" id="ademo-prog"></div>
-      </div>
+      <p class="tour-cap" id="tour-c4">On your phone. The same account, installed like an app on iPhone and Android.</p>
     </div>
-
-    <!-- Scene tabs -->
-    <div class="ademo-stages" id="ademo-stages">
-      <div class="ademo-stage-btn" id="st1"><span class="sdot"></span>Lead Arrives</div>
-      <div class="ademo-stage-btn" id="st2"><span class="sdot"></span>AI Scores</div>
-      <div class="ademo-stage-btn" id="st3"><span class="sdot"></span>WhatsApp Reply</div>
-      <div class="ademo-stage-btn" id="st4"><span class="sdot"></span>Pipeline</div>
-      <div class="ademo-stage-btn" id="st5"><span class="sdot"></span>Invoice</div>
-      <div class="ademo-stage-btn" id="st6"><span class="sdot"></span>Analytics</div>
-      <div class="ademo-stage-btn" id="st7"><span class="sdot"></span>Multi-Client</div>
-      <div class="ademo-stage-btn" id="st8"><span class="sdot"></span>Call Logs</div>
-      <div class="ademo-stage-btn" id="st9"><span class="sdot"></span>Export</div>
-      <div class="ademo-stage-btn" id="st10"><span class="sdot"></span>Port Number</div>
-      <div class="ademo-stage-btn" id="st11"><span class="sdot"></span>AI Video Ad</div>
-    </div>
+    <p class="tour-note" id="tour-note">Real NexCRM screens. The names and numbers are sample data.</p>
   </div>
-  <p style="text-align:center;font-size:11px;color:#737f96;margin-top:12px" id="demo-note">* واجهة المنتج الفعلية — الأرقام المعروضة توضيحية</p>
-</div>
+</section>
 
 <!-- STORY / PAIN -->
 <section class="story-section">
@@ -1599,17 +1258,14 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
     </div>
     <div class="pain-grid reveal reveal-d1">
       <div class="pain-card">
-        <div class="pain-num">01</div>
         <div class="pain-title" id="p1t">The Excel Nightmare</div>
         <div class="pain-desc" id="p1d">Your lead sheet has 400 rows, 6 tabs, and nobody knows which version is current. A lead who messaged 3 days ago just bought from your competitor.</div>
       </div>
       <div class="pain-card">
-        <div class="pain-num">02</div>
         <div class="pain-title" id="p2t">The WhatsApp Chaos</div>
         <div class="pain-desc" id="p2d">Sales reps are DMing from personal numbers. When they quit, they take the conversations with them. You have zero visibility into what's being said.</div>
       </div>
       <div class="pain-card">
-        <div class="pain-num">03</div>
         <div class="pain-title" id="p3t">The Invoice Headache</div>
         <div class="pain-desc" id="p3d">You're manually creating ZATCA invoices in Word, calculating 15% VAT by hand, and praying the QR code is right. Every invoice costs you 30 minutes.</div>
       </div>
@@ -1621,24 +1277,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
       <div class="sol-text">
         <h3 id="sol-h">NexCRM solves all of this — in one place, in Arabic, at one flat price.</h3>
         <p id="sol-p">Every lead automatically captured. Every WhatsApp conversation tracked. Every invoice with a ZATCA QR code in one click. <strong>Built for the Saudi market, not translated from Silicon Valley.</strong></p>
-      </div>
-    </div>
-    <div class="stats-band reveal reveal-d2">
-      <div class="stat-item">
-        <div class="stat-num" data-count="15"><span class="stat-num-val">0</span></div>
-        <div class="stat-label" id="st1l">Built-in modules.<br/>One login.</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num" data-count="30"><span class="stat-num-val">0</span><span id="st2s">s</span></div>
-        <div class="stat-label" id="st2l">To generate a<br/>ZATCA invoice</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num" data-count="100"><span class="stat-num-val">0</span><span id="st3s">%</span></div>
-        <div class="stat-label" id="st3l">Arabic-first.<br/>Not translated.</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num stat-num-text" id="st4v">349</div>
-        <div class="stat-label" id="st4l">SAR/mo flat.<br/>Not per seat.</div>
       </div>
     </div>
   </div>
@@ -1660,7 +1298,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f1t">WhatsApp Inbox + AI Replies</div>
         <div class="feat-desc" id="f1d">All your lead conversations in one place. Claude AI writes personalized Arabic or English WhatsApp replies in one tap — so your team closes faster.</div>
-        <span class="feat-tag">AI Powered</span>
       </div>
       <!-- 2 · AI Lead Scoring -->
       <div class="feat-card reveal reveal-d1">
@@ -1669,7 +1306,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f2t">AI Lead Scoring</div>
         <div class="feat-desc" id="f2d">Every lead gets scored 1-10 by AI. Strengths, risks, and the exact next action your team should take. No more guessing who to call first.</div>
-        <span class="feat-tag">⚡ Instant</span>
       </div>
       <!-- 3 · ZATCA Invoices -->
       <div class="feat-card reveal reveal-d2">
@@ -1678,7 +1314,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f3t">VAT Invoices with QR</div>
         <div class="feat-desc" id="f3d">Generate simplified VAT invoices with the e-invoicing Phase 1 QR code in 30 seconds. SAR currency. Arabic + English. Never hand-calculate VAT again.</div>
-        <span class="feat-tag">✅ Phase 1 QR</span>
       </div>
       <!-- 4 · Hijri Calendar -->
       <div class="feat-card reveal">
@@ -1687,7 +1322,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f4t">Hijri Calendar</div>
         <div class="feat-desc" id="f4d">Dual Hijri and Gregorian dates everywhere. Schedule Ramadan campaigns, Eid follow-ups, and Saudi national holiday timelines naturally.</div>
-        <span class="feat-tag">🇸🇦 Saudi-first</span>
       </div>
       <!-- 5 · Pipeline & Analytics -->
       <div class="feat-card reveal reveal-d1">
@@ -1696,7 +1330,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f5t">Pipeline &amp; Analytics</div>
         <div class="feat-desc" id="f5d">Visual kanban board, monthly performance charts, lead source breakdown. Know exactly which platform is making you money and which is wasting your budget.</div>
-        <span class="feat-tag">📊 Real-time</span>
       </div>
       <!-- 6 · Multi-Client -->
       <div class="feat-card reveal reveal-d2">
@@ -1705,7 +1338,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f6t">Multi-Client Agency</div>
         <div class="feat-desc" id="f6d">Manage every client from one login. Each client sees only their data. White-label branding per workspace.</div>
-        <span class="feat-tag">🏢 Agency-built</span>
       </div>
       <!-- 7 · Call Logs -->
       <div class="feat-card reveal">
@@ -1714,7 +1346,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f7t">Call Logs <span style="background:#fef3c7;color:#d97706;padding:2px 7px;border-radius:100px;font-size:10px;font-weight:700;margin-left:4px">NEW</span></div>
         <div class="feat-desc" id="f7d">Auto-capture every inbound, outbound and missed call via Twilio. Full AI transcript via Deepgram. Zero manual entry.</div>
-        <span class="feat-tag">📞 Auto-logged</span>
       </div>
       <!-- 8 · Export -->
       <div class="feat-card reveal reveal-d1">
@@ -1723,7 +1354,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f8t">Export PDF, Excel &amp; CSV <span style="background:#fef3c7;color:#d97706;padding:2px 7px;border-radius:100px;font-size:10px;font-weight:700;margin-left:4px">NEW</span></div>
         <div class="feat-desc" id="f8d">One click to export your call logs as a branded PDF report with stats, an Excel spreadsheet, or a CSV file.</div>
-        <span class="feat-tag">📊 One click</span>
       </div>
       <!-- 9 · Number Porting -->
       <div class="feat-card reveal reveal-d2">
@@ -1732,7 +1362,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f9t">Number Porting Guide <span style="background:#fef3c7;color:#d97706;padding:2px 7px;border-radius:100px;font-size:10px;font-weight:700;margin-left:4px">NEW</span></div>
         <div class="feat-desc" id="f9d">Port your existing Zain, STC, or Mobily number to Twilio in 4 steps — built right into the CRM with a visual guide.</div>
-        <span class="feat-tag">🔌 Saudi numbers</span>
       </div>
       <!-- 10 · Hot Leads Going Cold -->
       <div class="feat-card reveal">
@@ -1741,7 +1370,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f10t">Hot Leads Going Cold</div>
         <div class="feat-desc" id="f10d">The dashboard flags every lead nobody has touched in 24 hours — by name, by day count, in red at the top. The leak you can't see is the one that costs you.</div>
-        <span class="feat-tag">🔥 Leak alarm</span>
       </div>
       <!-- 11 · AI Lead Generator -->
       <div class="feat-card reveal reveal-d1">
@@ -1750,7 +1378,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f11t">AI Lead Generator</div>
         <div class="feat-desc" id="f11d">Pull new prospects by industry and city, straight into your pipeline. Every other module manages the leads you already have — this one finds the ones you don't.</div>
-        <span class="feat-tag">🎯 Finds new leads</span>
       </div>
       <!-- 12 · Campaigns, Content & Deliverables -->
       <div class="feat-card reveal reveal-d2">
@@ -1759,7 +1386,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f12t">Campaigns, Content &amp; Deliverables</div>
         <div class="feat-desc" id="f12d">Plan the campaign, schedule the content, track what you owe each client. The agency delivery side lives next to the leads instead of in three other tools.</div>
-        <span class="feat-tag">🗂 Agency workflow</span>
       </div>
       <!-- 13 · AI Video Ad Generator -->
       <div class="feat-card reveal">
@@ -1768,7 +1394,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f13t">AI Video Ad Generator</div>
         <div class="feat-desc" id="f13d">Turn a product photo or idea into a polished vertical video ad with a lip-synced Arabic voiceover — ready for Snapchat, TikTok or Reels in minutes. No camera, no voice actor, no editor.</div>
-        <span class="feat-tag">🎬 No camera needed</span>
       </div>
       <!-- 14 · AI Campaign Ideas Generator -->
       <div class="feat-card reveal reveal-d1">
@@ -1777,7 +1402,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f14t">AI Campaign Ideas Generator</div>
         <div class="feat-desc" id="f14d">Tell Claude the client, the goal, the platform — get five ready-to-shoot campaign concepts back in seconds. No blank page, no waiting on a creative brief.</div>
-        <span class="feat-tag">💡 Never a blank page</span>
       </div>
       <!-- 15 · In-App Payment Links -->
       <div class="feat-card reveal reveal-d2" style="display:none"><!-- hidden until in-app payment links ship -->
@@ -1786,7 +1410,6 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
         </div>
         <div class="feat-title" id="f15t">In-App Payment Links <span style="background:#e0e7ff;color:#4338ca;padding:2px 7px;border-radius:100px;font-size:10px;font-weight:700;margin-left:4px">SOON</span></div>
         <div class="feat-desc" id="f15d">Coming soon: send a payment link straight from a WhatsApp thread. Client pays, invoice closes, pipeline updates — no separate payment app.</div>
-        <span class="feat-tag">💳 Get paid in-chat</span>
       </div>
     </div>
   </div>
@@ -1840,54 +1463,7 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
       </div>
     </div>
     <div class="dealer-right reveal reveal-d2">
-      <div class="dealer-card">
-        <div class="dc-header">
-          <div class="dc-avatar">ن</div>
-          <div>
-            <div class="dc-name">شركة النخبة — الرياض</div>
-            <div class="dc-org" id="dc-org">Active workspace · this month</div>
-          </div>
-        </div>
-        <div class="dc-metrics">
-          <div class="dc-metric">
-            <div class="dc-metric-val" style="color:#60a5fa">47</div>
-            <div class="dc-metric-label">Leads this month</div>
-          </div>
-          <div class="dc-metric">
-            <div class="dc-metric-val" style="color:#34d399">SAR 1.8M</div>
-            <div class="dc-metric-label">Pipeline value</div>
-          </div>
-          <div class="dc-metric">
-            <div class="dc-metric-val" style="color:#fbbf24">38%</div>
-            <div class="dc-metric-label">Conversion rate</div>
-          </div>
-          <div class="dc-metric">
-            <div class="dc-metric-val" style="color:#a78bfa">8.2</div>
-            <div class="dc-metric-label">AI score avg</div>
-          </div>
-        </div>
-        <div class="dc-lead">
-          <div>
-            <div class="dc-lead-name">فهد السبيعي</div>
-            <div class="dc-lead-source">Snapchat · 11 minutes ago · New</div>
-          </div>
-          <span class="dc-badge" style="display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> AI Reply Ready</span>
-        </div>
-        <div class="dc-lead">
-          <div>
-            <div class="dc-lead-name">محمد العتيبي</div>
-            <div class="dc-lead-source">Instagram · 2 hours ago · Warm</div>
-          </div>
-          <span class="dc-badge" style="background:rgba(245,158,11,0.15);color:#fbbf24">⏰ Follow up</span>
-        </div>
-        <div class="dc-lead">
-          <div>
-            <div class="dc-lead-name">Nora Al-Qahtani</div>
-            <div class="dc-lead-source">TikTok · Yesterday · Won ✓</div>
-          </div>
-          <span class="dc-badge" style="background:rgba(34,197,94,0.15);color:#34d399" style="display:inline-flex;align-items:center;gap:5px"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Closed</span>
-        </div>
-      </div>
+      <div class="tour-phone tour-phone-solo"><img src="shot-dashboard-phone-en.webp" data-src-en="shot-dashboard-phone-en.webp" data-src-ar="shot-dashboard-phone-ar.webp" width="780" height="1600" alt="NexCRM on a phone: totals, leads by stage and follow-ups" data-alt-id="deal-a1" loading="lazy" decoding="async"/></div>
     </div>
   </div>
 </section>
@@ -2077,7 +1653,7 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
     <a href="/terms" id="fl7">Terms</a>
     <a href="#" id="fl8" data-cookie-settings>Cookie settings</a>
   </div>
-  <p class="footer-copy">🇸🇦 Made in Saudi Arabia · © 2026 NexCRM</p>
+  <p class="footer-copy" id="foot-copy">Built in Riyadh. © 2026 NexCRM</p>
 </footer>
 
 <script>
@@ -2085,8 +1661,8 @@ body.ar .nx-plane-box{transform:scaleX(-1)}
 let lang = (window.NX_PAGE_LANG || 'en');
 const T = {
   en:{
-    'lang-btn':'🇸🇦 عربي','nav-cta':'Try Free →','book-text':'Book a Demo',
-    'hero-badge':'🇸🇦 Built for Saudi Business',
+    'lang-btn':'عربي','nav-cta':'Try Free →','book-text':'Book a Demo',
+    
     'hero-h1':'Your leads are<br/><em>slipping away.</em><br/>Stop the leak.',
     'hero-sub':'Every day, your sales team is juggling <strong>WhatsApp, Excel, and sticky notes</strong> while your competitors are closing deals faster. NexCRM is the Arabic-first CRM that turns every Instagram, Snapchat and TikTok lead into a closed deal — built specifically for Saudi business.',
     'hero-cta1':'Start Free — No Card Needed','hero-cta2':'Book a WhatsApp Demo',
@@ -2168,8 +1744,8 @@ const T = {
     'fq5':'Are the invoices VAT compliant?','fa5':'Simplified VAT invoices with QR code and 15% VAT are built in, in SAR, Arabic and English. This covers e-invoicing Phase 1 (generation). Phase 2 (integration with ZATCA\'s Fatoora platform) isn\'t available in NexCRM yet, so if ZATCA has notified your business for Phase 2, issue your tax invoices from a Fatoora-integrated system.',
   },
   ar:{
-    'lang-btn':'🇬🇧 English','nav-cta':'جرب مجاناً ←','book-text':'احجز عرضاً',
-    'hero-badge':'🇸🇦 مبني للأعمال السعودية',
+    'lang-btn':'English','nav-cta':'جرب مجاناً ←','book-text':'احجز عرضاً',
+    
     'hero-h1':'عملاؤك المحتملون<br/><em>يهربون منك.</em><br/>أوقف النزيف.',
     'hero-sub':'كل يوم، فريق مبيعاتك منشغل بـ <strong>واتساب وإكسل وملاحظات ورقية</strong> بينما منافسوك يغلقون الصفقات بسرعة أكبر. NexCRM هو نظام CRM عربي أولاً يحول كل عميل من انستقرام وسناب شات وتيك توك إلى صفقة مغلقة — مبني خصيصاً للسوق السعودي.',
     'hero-cta1':'ابدأ مجاناً — بدون بطاقة','hero-cta2':'احجز عرضاً على واتساب',
@@ -2357,6 +1933,26 @@ Object.assign(T.ar, {
   "pz-table":"<thead><tr><th scope=\"col\">الميزة</th><th scope=\"col\">Starter</th><th scope=\"col\" class=\"pz-hot\">Pro</th><th scope=\"col\">Agency</th><th scope=\"col\">Custom</th></tr></thead><tbody><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">الفريق</th></tr><tr><th scope=\"row\">المستخدمون</th><td>3</td><td class=\"pz-hot\">10</td><td>بلا حدود</td><td>بلا حدود</td></tr><tr><th scope=\"row\">مساحات العمل</th><td>1</td><td class=\"pz-hot\">1</td><td>بلا حدود</td><td>بلا حدود</td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">المبيعات</th></tr><tr><th scope=\"row\">العملاء المحتملون</th><td>بلا حدود</td><td class=\"pz-hot\">بلا حدود</td><td>بلا حدود</td><td>بلا حدود</td></tr><tr><th scope=\"row\">صندوق واتساب</th><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">خط المبيعات والتحليلات</th><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">التقويم الهجري</th><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">فواتير ضريبية برمز QR (المرحلة الأولى)</th><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">حملات البريد والرسائل والواتساب</th><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">الذكاء الاصطناعي</th></tr><tr><th scope=\"row\">تقييم العملاء بالذكاء الاصطناعي</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">ردود واتساب AI</th><td>—</td><td class=\"pz-hot\">500/شهر</td><td>حد أعلى</td><td>حسب الاتفاق</td></tr><tr><th scope=\"row\">سجل المكالمات مع التفريغ</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">توليد عملاء بالذكاء الاصطناعي</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">إعلانات فيديو AI</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td>حسب الاستخدام</td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">البيانات والعلامة</th></tr><tr><th scope=\"row\">تصدير PDF / Excel / CSV</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">سجل التدقيق</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">تقارير العملاء</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr><th scope=\"row\">علامتك الخاصة لكل عميل</th><td><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td class=\"pz-hot\"><span class=\"pz-n\" aria-label=\"غير متوفر\">—</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr><tr class=\"pz-grp\"><th scope=\"rowgroup\" colspan=\"5\">الدعم</th></tr><tr><th scope=\"row\">الدعم</th><td>واتساب</td><td class=\"pz-hot\">أولوية</td><td>أولوية</td><td>اتفاقية خدمة</td></tr><tr><th scope=\"row\">الإعداد وتدريب الفريق</th><td>اختياري</td><td class=\"pz-hot\">اختياري</td><td>اختياري</td><td><span class=\"pz-y\" aria-label=\"متوفر\">✓</span></td></tr></tbody>"
 });
 
+Object.assign(T.en, {
+  'hero-facts': '14-day free trial, no card needed. Arabic and English.',
+  'tour-t1': 'Dashboard', 'tour-t2': 'Leads', 'tour-t3': 'Pipeline', 'tour-t4': 'On your phone',
+  'tour-c1': "Dashboard. Today's numbers, every lead by stage, and who hasn't been contacted yet.",
+  'tour-c2': 'Leads. Every enquiry with its source, owner and value. One tap opens WhatsApp.',
+  'tour-c3': 'Pipeline. Move a deal from New to Converted and see the value sitting in each stage.',
+  'tour-c4': 'On your phone. The same account, installed like an app on iPhone and Android.',
+  'tour-note': 'Real NexCRM screens. The names and numbers are sample data.',
+  'foot-copy': 'Built in Riyadh. © 2026 NexCRM'
+});
+Object.assign(T.ar, {
+  'hero-facts': 'تجربة مجانية 14 يوماً بدون بطاقة. بالعربية والإنجليزية.',
+  'tour-t1': 'لوحة التحكم', 'tour-t2': 'العملاء', 'tour-t3': 'خط المبيعات', 'tour-t4': 'على جوالك',
+  'tour-c1': 'لوحة التحكم. أرقام اليوم، كل العملاء حسب المرحلة، ومن لم يتم التواصل معه بعد.',
+  'tour-c2': 'العملاء. كل استفسار مع مصدره ومسؤوله وقيمته. ضغطة واحدة تفتح واتساب.',
+  'tour-c3': 'خط المبيعات. انقل الصفقة من «جديد» إلى «تم التحويل» وشاهد قيمة كل مرحلة.',
+  'tour-c4': 'على جوالك. نفس الحساب، يُثبَّت كتطبيق على آيفون وأندرويد.',
+  'tour-note': 'شاشات حقيقية من NexCRM. الأسماء والأرقام بيانات تجريبية.',
+  'foot-copy': 'صُمّم في الرياض. © 2026 NexCRM'
+});
 function toggleLang(){
   setTimeout(function(){ if (window.pzRefresh) window.pzRefresh(); }, 0);
   // Built pages (/ = Arabic, /en/ = English) switch by URL so each language has its own indexable page.
@@ -2377,284 +1973,21 @@ function toggleLang(){
     const el = document.getElementById(id);
     if(el) el.innerHTML = t[id];
   });
+  try { nxShots(lang); } catch (e) {}
 }
 
 
-// ── ANIMATED DEMO ENGINE ──
-(function(){
-  const SCENES = 11;
-  const DURATION = [4000,4000,6000,4000,4500,4500,4000,5000,5000,5500,6000]; // ms per scene
-  let cur = 0, timer = null, progTimer = null, started = false;
-
-  const waReply = 'مرحباً فهد، شكراً لتواصلك معنا! استلمنا طلبك لعرض سعر عقد الخدمات السنوي، والعرض جاهز عندنا. نرسله لك اليوم ونرتّب مكالمة قصيرة نشرح فيها التفاصيل. أي وقت يناسبك؟';
-
-  function setNav(ids) {
-    ['dnav-dash','dnav-leads','dnav-pipe','dnav-wa','dnav-inv','dnav-analytics','dnav-clients']
-      .forEach(id => { const el=document.getElementById(id); if(el) el.className='ademo-nav-item'; });
-    ids.forEach(id => { const el=document.getElementById(id); if(el) el.classList.add('on'); });
-  }
-
-  function setStages(active) {
-    for(let i=1;i<=SCENES;i++){
-      const el=document.getElementById('st'+i);
-      if(!el) continue;
-      el.className = 'ademo-stage-btn' + (i<active?' done':i===active?' on':'');
-    }
-  }
-
-  function showScene(n) {
-    const m9=document.getElementById("s9-menu");
-    const d9=document.getElementById("s9-done");
-    if(m9){m9.style.opacity="0";m9.style.transform="translateY(-8px)";}
-    if(d9){d9.style.display="none";}
-    ["s10-s1","s10-s2","s10-s3","s10-s4"].forEach(id=>{
-      const el=document.getElementById(id);
-      if(el){el.style.opacity="0";el.style.transform="translateX(-10px)";}
-    });
-    const cl=document.getElementById("s8-calls");
-    if(cl) cl.innerHTML="";
-    ["s8-total","s8-missed","s8-avg","s8-trans"].forEach(id=>{
-      const el=document.getElementById(id);
-      if(el) el.textContent=id==="s8-avg"?"0m":"0";
-    });
-    const s11p=document.getElementById("s11-prompt");
-    if(s11p) s11p.innerHTML="";
-    ["s11-st1","s11-st2","s11-st3"].forEach(id=>document.getElementById(id)?.classList.remove('lit'));
-    const s11play=document.getElementById("s11-play"), s11ready=document.getElementById("s11-ready");
-    if(s11play) s11play.style.opacity="0";
-    if(s11ready) s11ready.style.opacity="0";
-    for(let i=1;i<=SCENES;i++){
-      const el=document.getElementById('scene-'+i);
-      if(!el) continue;
-      el.classList.remove('active','exit');
-      if(i===n) el.classList.add('active');
-    }
-    setStages(n);
-    animateProgress(DURATION[n-1]);
-    runSceneLogic(n);
-    runSceneLogicNew(n);
-  }
-
-  function animateProgress(dur) {
-    clearInterval(progTimer);
-    const bar = document.getElementById('ademo-prog');
-    if(!bar) return;
-    bar.style.transition='none'; bar.style.width='0%';
-    let p=0; const step=100/(dur/80);
-    progTimer = setInterval(()=>{
-      p+=step; bar.style.transition='width 0.08s linear'; bar.style.width=Math.min(p,100)+'%';
-      if(p>=100) clearInterval(progTimer);
-    },80);
-  }
-
-  function typeText(el, text, speed, cb){
-    el.innerHTML='<span class="tcursor"></span>';
-    let i=0;
-    const iv=setInterval(()=>{
-      if(i<text.length){ el.innerHTML=text.slice(0,++i)+'<span class="tcursor"></span>'; }
-      else{ el.innerHTML=text; clearInterval(iv); if(cb) setTimeout(cb,300); }
-    },speed);
-  }
-
-  function runSceneLogic(n){
-    if(n===1){
-      setNav(['dnav-dash']);
-      // Show notification after 800ms
-      setTimeout(()=>{
-        const t=document.getElementById('s1-toast');
-        if(t) t.classList.add('show');
-      },800);
-      // New lead row slides in at 1.5s
-      setTimeout(()=>{
-        const row=document.getElementById('s1-newrow');
-        if(row){
-          row.style.display='grid';
-          row.innerHTML=`<span class="ademo-name">فهد السبيعي</span><span style="color:#fbbf24;font-size:10px">Snapchat</span><span><span class="ap ap-new">New</span></span><span style="color:#4a5568;font-size:12px">—</span><span style="color:#60a5fa;font-size:10px">Scoring...</span>`;
-          row.classList.add('highlight');
-          const stat=document.getElementById('s1-leads');
-          if(stat) stat.textContent='25';
-          document.getElementById('s1-stat1')?.classList.add('lit');
-        }
-      },1500);
-      // Hide toast at 3.5s
-      setTimeout(()=>{
-        const t=document.getElementById('s1-toast');
-        if(t) t.classList.remove('show');
-      },3500);
-    }
-
-    if(n===2){
-      setNav(['dnav-leads']);
-      setTimeout(()=>{
-        const fill=document.getElementById('s2-fill');
-        if(fill) fill.style.width='84%';
-      },400);
-    }
-
-    if(n===3){
-      setNav(['dnav-wa']);
-      setTimeout(()=>{
-        const reply=document.getElementById('s3-reply');
-        if(reply) typeText(reply, waReply, 25, ()=>{
-          const btn=document.getElementById('s3-btn');
-          if(btn){ btn.style.background='linear-gradient(135deg,#16a34a,#15803d)'; }
-        });
-      },600);
-    }
-
-    if(n===4){
-      setNav(['dnav-pipe']);
-      setTimeout(()=>{
-        const deal=document.getElementById('s4-deal');
-        const wonCol=document.getElementById('s4-won-col');
-        const newWon=document.getElementById('s4-new-won');
-        const wonCount=document.getElementById('s4-won-count');
-        if(deal) deal.classList.add('moving');
-        setTimeout(()=>{
-          if(deal) deal.style.display='none';
-          if(newWon){
-            newWon.style.display='block';
-            newWon.className='ademo-deal won-row';
-            newWon.innerHTML='<div class="ademo-deal-name">Khalid Al-Dosari</div><div class="ademo-deal-val">GX · <span>SAR 175K</span></div>';
-          }
-          if(wonCount) wonCount.textContent='3';
-        },700);
-      },1800);
-    }
-
-    if(n===5){
-      setNav(['dnav-inv']);
-      setTimeout(()=>{
-        const badge=document.getElementById('s5-badge');
-        const sub=document.getElementById('s5-sub');
-        const vat=document.getElementById('s5-vat');
-        const total=document.getElementById('s5-total');
-        const qr=document.getElementById('s5-qr');
-        if(badge) badge.textContent='QR · Phase 1';
-        if(badge) badge.style.background='rgba(52,211,153,0.12)';
-        if(badge) badge.style.borderColor='rgba(52,211,153,0.2)';
-        setTimeout(()=>{ if(sub) sub.textContent='SAR 152,174'; },300);
-        setTimeout(()=>{ if(vat) vat.textContent='SAR 22,826'; },600);
-        setTimeout(()=>{ if(total) total.textContent='SAR 175,000'; },900);
-        setTimeout(()=>{
-          if(qr) qr.style.background='rgba(52,211,153,0.08)';
-          if(qr) qr.style.border='1px solid rgba(52,211,153,0.2)';
-        },1000);
-      },700);
-    }
-
-    if(n===6){
-      setNav(['dnav-analytics']);
-      const bars = [{id:'b1',h:42},{id:'b2',h:58},{id:'b3',h:71},{id:'b4',h:88},{id:'b5',h:65},{id:'b6',h:95}];
-      bars.forEach((b,i)=>{
-        setTimeout(()=>{
-          const el=document.getElementById(b.id);
-          if(el) el.style.height=b.h+'%';
-        }, 300+i*120);
-      });
-      const sources=[{id:'sf1',w:'76%'},{id:'sf2',w:'58%'},{id:'sf3',w:'42%'},{id:'sf4',w:'24%'}];
-      sources.forEach((s,i)=>{
-        setTimeout(()=>{
-          const el=document.getElementById(s.id);
-          if(el) el.style.width=s.w;
-        },400+i*180);
-      });
-    }
-
-    if(n===7){
-      setNav(['dnav-clients']);
-      const clients=['cl1','cl2','cl3','cl4'];
-      clients.forEach((id,i)=>{
-        setTimeout(()=>{
-          clients.forEach(c=>document.getElementById(c)?.classList.remove('active-client'));
-          document.getElementById(id)?.classList.add('active-client');
-        }, i*900);
-      });
-    }
-  }
-
-  function runSceneLogicNew(n){
-    if(n===8){
-      const el=id=>document.getElementById(id);
-      setTimeout(()=>{ if(el('s8-total')) el('s8-total').textContent='12'; },300);
-      setTimeout(()=>{ if(el('s8-missed')) el('s8-missed').textContent='3'; },500);
-      setTimeout(()=>{ if(el('s8-avg')) el('s8-avg').textContent='4m'; },700);
-      setTimeout(()=>{ if(el('s8-trans')) el('s8-trans').textContent='8'; },900);
-      const list=el('s8-calls');
-      if(list) list.innerHTML='';
-      const calls=[
-        {name:'فهد السبيعي',phone:'+966 50 123 4567',type:'Inbound',color:'#60a5fa',bg:'rgba(37,99,235,0.12)',icon:'↙',dur:'6m',tr:true},
-        {name:'محمد العتيبي',phone:'+966 55 987 6543',type:'Missed',color:'#f87171',bg:'rgba(220,38,38,0.12)',icon:'✕',dur:'—',tr:false},
-        {name:'Nora Al-Qahtani',phone:'+966 58 246 1357',type:'Outbound',color:'#34d399',bg:'rgba(22,163,74,0.12)',icon:'↗',dur:'3m',tr:true},
-      ];
-      calls.forEach((c,i)=>{
-        setTimeout(()=>{
-          if(!list) return;
-          const row=document.createElement('div');
-          row.style.cssText='display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,0.05)';
-          row.innerHTML=`<div style="width:30px;height:30px;border-radius:8px;background:${c.bg};color:${c.color};display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex-shrink:0">${c.icon}</div><div style="flex:1;min-width:0"><div style="font-size:12px;font-weight:700;color:#e2e8f0">${c.name}</div><div style="font-size:10px;color:#4a5568;margin-top:1px">${c.phone} · ${c.dur}${c.tr?' · <span style="color:#60a5fa">Transcript ✓</span>':''}</div></div><span style="background:${c.bg};color:${c.color};padding:2px 8px;border-radius:100px;font-size:10px;font-weight:700;white-space:nowrap">${c.type}</span>`;
-          list.appendChild(row);
-        },400+i*500);
-      });
-    }
-    if(n===9){
-      const menu=document.getElementById('s9-menu');
-      const done=document.getElementById('s9-done');
-      setTimeout(()=>{ if(menu){menu.style.opacity='1';menu.style.transform='translateY(0)';} },400);
-      ['s9-opt1','s9-opt2','s9-opt3'].forEach((id,i)=>{
-        setTimeout(()=>{
-          const el=document.getElementById(id);
-          if(el){ el.style.background='rgba(37,99,235,0.2)'; setTimeout(()=>{ el.style.background='none'; },500); }
-        },700+i*550);
-      });
-      setTimeout(()=>{
-        if(menu){menu.style.opacity='0';menu.style.transform='translateY(-8px)';}
-        if(done){done.style.display='block';}
-      },3000);
-    }
-    if(n===10){
-      ['s10-s1','s10-s2','s10-s3','s10-s4'].forEach((id,i)=>{
-        setTimeout(()=>{
-          const el=document.getElementById(id);
-          if(el){el.style.opacity='1';el.style.transform='translateX(0)';}
-        },300+i*1000);
-      });
-    }
-    if(n===11){
-      const el=id=>document.getElementById(id);
-      const prompt=el('s11-prompt');
-      if(prompt) typeText(prompt,'عرض الصيف — فيديو ترويجي 15 ثانية',22);
-      ['s11-st1','s11-st2','s11-st3'].forEach((id,i)=>{
-        setTimeout(()=>{ el(id)?.classList.add('lit'); },1500+i*950);
-      });
-      setTimeout(()=>{ if(el('s11-play')) el('s11-play').style.opacity='1'; },4600);
-      setTimeout(()=>{ if(el('s11-ready')) el('s11-ready').style.opacity='1'; },5000);
-    }
-  }
-
-  function nextScene(){
-    cur = (cur % SCENES) + 1;
-    showScene(cur);
-    timer = setTimeout(nextScene, DURATION[cur-1]);
-  }
-
-  function startDemo(){
-    if(started) return;
-    started=true;
-    cur=1;
-    showScene(1);
-    timer = setTimeout(nextScene, DURATION[0]);
-  }
-
-  // Trigger when visible
-  const wrap = document.querySelector('.ademo-wrap');
-  if(wrap){
-    const obs = new IntersectionObserver(entries=>{
-      entries.forEach(e=>{ if(e.isIntersecting) startDemo(); });
-    },{threshold:0.25});
-    obs.observe(wrap);
-  }
-})();
+// ── PRODUCT TOUR ──
+document.querySelectorAll('.tour-tab').forEach(function (tab) {
+  tab.addEventListener('click', function () {
+    var n = tab.getAttribute('data-tour');
+    document.querySelectorAll('.tour-tab').forEach(function (t) { var on = t === tab; t.classList.toggle('on', on); t.setAttribute('aria-selected', on ? 'true' : 'false'); });
+    document.querySelectorAll('.tour-panel').forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== n; });
+    try { if (window.gtag) gtag('event', 'view_product_screen', { screen: n }); } catch (e) {}
+  });
+});
+if (window.matchMedia && window.matchMedia('(max-width:640px)').matches) { var _pt = document.getElementById('tour-t4'); if (_pt) _pt.click(); }
+function nxShots(l) { document.querySelectorAll('img[data-src-en]').forEach(function (i) { var u = i.getAttribute('data-src-' + l); if (u && i.getAttribute('src') !== u) i.setAttribute('src', u); }); }
 // ── SCROLL REVEAL ──
 const obs = new IntersectionObserver(entries=>{
   entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')});

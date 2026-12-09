@@ -7,12 +7,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { parseHTML } from 'linkedom';
+import { PAGES, renderPage, pageUrl } from './pages.mjs';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const OUT = path.join(ROOT, 'dist');
 const SITE = 'https://www.getnexcrm.com';
 const SKIP = new Set(['dist', 'node_modules', '.git', '.github', 'build.mjs', 'package.json',
-  'package-lock.json', 'vercel.json', 'README.md', '.gitignore', '.vercel']);
+  'package-lock.json', 'vercel.json', 'README.md', '.gitignore', '.vercel', 'pages.mjs']);
 
 const src = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 
@@ -36,6 +37,15 @@ const META = {
     desc: 'The Arabic-first CRM for Saudi businesses: one WhatsApp inbox, AI lead scoring, ZATCA QR VAT invoices and a flat monthly price, not per seat. Start a 14-day free trial.',
     url: SITE + '/en/', locale: 'en_US', alt: 'ar_SA', dir: 'ltr',
   },
+};
+
+const ALT_AR = {
+  'tour-a1': 'لوحة تحكم NexCRM: الإجماليات، العملاء حسب المرحلة، الأداء الشهري ومصادر العملاء',
+  'tour-a2': 'قائمة العملاء في NexCRM مع الجوال والمصدر والحالة والقيمة والمسؤول لكل عميل',
+  'tour-a3': 'خط المبيعات في NexCRM: عمود لكل مرحلة مع إجمالي قيمتها',
+  'tour-a4': 'لوحة تحكم NexCRM على الجوال',
+  'tour-a5': 'خط المبيعات في NexCRM على الجوال',
+  'deal-a1': 'NexCRM على الجوال: الإجماليات، العملاء حسب المرحلة والمتابعات',
 };
 
 function setAttr(doc, sel, attr, val) {
@@ -72,6 +82,20 @@ function build(lang) {
     l.setAttribute('rel', 'alternate'); l.setAttribute('hreflang', hl); l.setAttribute('href', href);
     canon.after(l);
   }
+  // Product screenshots and their alt text follow the page language.
+  document.querySelectorAll('img[data-src-' + lang + ']').forEach((img) => {
+    img.setAttribute('src', img.getAttribute('data-src-' + lang));
+    const alt = lang === 'ar' && ALT_AR[img.getAttribute('data-alt-id')];
+    if (alt) img.setAttribute('alt', alt);
+  });
+  // Footer: links to the topic pages, so visitors and crawlers can reach them from the home page.
+  const foot = document.querySelector('footer .footer-links');
+  if (foot) {
+    const nav = document.createElement('div');
+    nav.setAttribute('class', 'footer-links footer-topics');
+    nav.innerHTML = PAGES.map((p) => `<a href="${lang === 'en' ? '/en/' : '/'}${p.slug}">${p[lang].nav}</a>`).join('\n    ');
+    foot.after(nav);
+  }
   const flag = document.createElement('script');
   flag.textContent = `window.NX_PAGE_LANG=${JSON.stringify(lang)};`;
   document.head.prepend(flag);
@@ -96,6 +120,10 @@ for (const f of fs.readdirSync(ROOT)) {
 fs.writeFileSync(path.join(OUT, 'index.html'), build('ar'));
 fs.mkdirSync(path.join(OUT, 'en'), { recursive: true });
 fs.writeFileSync(path.join(OUT, 'en', 'index.html'), build('en'));
+for (const p of PAGES) {
+  fs.writeFileSync(path.join(OUT, p.slug + '.html'), renderPage(p, 'ar'));
+  fs.writeFileSync(path.join(OUT, 'en', p.slug + '.html'), renderPage(p, 'en'));
+}
 
 // 3. Sitemap with hreflang pairs.
 const today = new Date().toISOString().slice(0, 10);
@@ -105,6 +133,12 @@ const pair = '\n    <xhtml:link rel="alternate" hreflang="ar" href="' + SITE + '
 const urls = [
   [SITE + '/', '1.0', pair],
   [SITE + '/en/', '0.9', pair],
+  ...PAGES.flatMap((p) => {
+    const alt = '\n    <xhtml:link rel="alternate" hreflang="ar" href="' + pageUrl(p.slug, 'ar') + '"/>' +
+      '\n    <xhtml:link rel="alternate" hreflang="en" href="' + pageUrl(p.slug, 'en') + '"/>' +
+      '\n    <xhtml:link rel="alternate" hreflang="x-default" href="' + pageUrl(p.slug, 'ar') + '"/>';
+    return [[pageUrl(p.slug, 'ar'), '0.8', alt], [pageUrl(p.slug, 'en'), '0.7', alt]];
+  }),
   [SITE + '/privacy', '0.3', ''],
   [SITE + '/terms', '0.3', ''],
 ];
@@ -112,5 +146,30 @@ fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
   urls.map(([u, pr, alt]) => `  <url>\n    <loc>${u}</loc>\n    <lastmod>${today}</lastmod>\n    <priority>${pr}</priority>${alt}\n  </url>`).join('\n') +
   '\n</urlset>\n');
+
+// 4. llms.txt: a plain summary for AI assistants, generated so it always lists the current pages.
+fs.writeFileSync(path.join(OUT, 'llms.txt'), `# NexCRM
+
+> NexCRM is a sales CRM for businesses in Saudi Arabia, in Arabic (right to left) and English. It collects customer enquiries from WhatsApp, ads and the website into one list, assigns each to a salesperson, and tracks it through a pipeline until the deal closes. Flat monthly price, not per user.
+
+## Facts
+
+- Who it is for: small and medium businesses in Saudi Arabia that sell through conversations: clinics, real estate offices, contracting, training centres, marketing agencies, showrooms, online stores.
+- Main features: leads list with source and owner; sales pipeline with five stages (New, In Progress, Qualified, Converted, Unqualified) and value per stage; follow-up reminders; one-tap WhatsApp with AI-drafted replies in Arabic or English; AI lead scoring from 1 to 10; email, SMS and WhatsApp campaigns with recorded consent; simplified VAT invoices with QR code; Hijri and Gregorian dates; separate workspaces per branch or client; Excel and CSV import and export.
+- E-invoicing: issues simplified VAT invoices with the ZATCA Phase 1 QR code. Phase 2 (Fatoora integration) is not available yet.
+- Lead capture: website form, and Instagram, Snapchat and TikTok lead ads through Zapier or Make.
+- Pricing: Starter SAR 349 per month, Pro SAR 699 per month, Agency SAR 1,199 per month. Flat price, not per user. 14-day free trial, no card needed. Optional one-time setup service: SAR 1,500.
+- Platforms: web browser; installs as an app on iPhone and Android.
+- Languages: Arabic and English.
+- Contact: WhatsApp +966 54 833 4354. Based in Riyadh, Saudi Arabia.
+
+## Pages
+
+- [Home, Arabic](${SITE}/): overview, features, pricing, free trial
+- [Home, English](${SITE}/en/)
+${PAGES.map((p) => `- [${p.en.nav}](${pageUrl(p.slug, 'en')}): ${p.en.desc}\n- [${p.ar.nav}](${pageUrl(p.slug, 'ar')}): ${p.ar.desc}`).join('\n')}
+- [Privacy](${SITE}/privacy)
+- [Terms](${SITE}/terms)
+`);
 
 console.log('Built dist/: / (ar), /en/ (en), sitemap with', urls.length, 'URLs');
