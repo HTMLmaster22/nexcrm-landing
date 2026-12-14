@@ -164,6 +164,92 @@ export const PAGES = [
       ],
     },
   },
+  {
+    slug: 'lead-ads-crm', shot: 'dashboard',
+    en: {
+      nav: 'Lead ads to CRM',
+      title: 'Send Snapchat, TikTok and Instagram Lead Ads to a CRM | NexCRM',
+      desc: 'Stop downloading lead files from Snapchat, TikTok and Instagram ads. Each new lead reaches NexCRM through Zapier or Make, gets an owner and a WhatsApp follow-up.',
+      h1: 'Send your Snapchat, TikTok and Instagram ad leads straight to your CRM',
+      lead: 'A lead form on an ad collects a name and a mobile number, then leaves them in a file inside the ad platform. If nobody downloads that file today, the customer hears from someone else first. NexCRM puts each new lead in front of a salesperson.',
+      alt: 'NexCRM dashboard showing leads by source, leads by stage and pipeline value',
+      sections: [
+        ['How the connection works', 'Each NexCRM workspace has its own link for receiving leads. In Zapier or Make you choose your Snapchat, TikTok or Instagram lead form as the start and that link as the end. From then on, every new lead is added to your leads list on its own.'],
+        ['Every lead gets an owner', 'Assign the lead to a salesperson and they get an email alert. The dashboard lists by name the leads that have waited more than 24 hours, so a quiet lead is noticed.'],
+        ['Follow up on WhatsApp in one tap', 'Open the customer\'s WhatsApp chat from the lead. NexCRM can draft the first message in Arabic or English. You review it and send it from your own number.'],
+        ['See which platform brings buyers', 'Every lead keeps its source. The dashboard counts leads per source, and the pipeline shows how many of them reached a deal and what they were worth.'],
+      ],
+      faq: [
+        ['Do I need a Zapier or Make account?', 'Yes. NexCRM receives leads from ad platforms through Zapier or Make, so you need an account with one of them. If you prefer, our setup service connects it for you.'],
+        ['Can I add leads from old campaigns?', 'Yes. Download the leads file from the ad platform and import it into NexCRM as Excel or CSV.'],
+        ['Does it work with a website form or Google Forms?', 'Yes. Any tool that can send data to a link can add leads to NexCRM, including your website form and Google Forms.'],
+        ['Does NexCRM run or manage my ads?', 'No. You keep running your ads in the ad platform. NexCRM takes over once someone fills in the form.'],
+      ],
+    },
+    ar: {
+      nav: 'ربط الإعلانات بالـ CRM',
+      title: 'ربط إعلانات سناب شات وتيك توك وإنستقرام بنظام CRM | NexCRM',
+      desc: 'توقف عن تنزيل ملفات العملاء من إعلانات سناب شات وتيك توك وإنستقرام. كل عميل جديد يصل إلى NexCRM عبر Zapier أو Make، ويُسند إلى موظف، ويُتابع على واتساب.',
+      h1: 'أوصل عملاء إعلانات سناب شات وتيك توك وإنستقرام إلى نظام CRM مباشرة',
+      lead: 'نموذج العملاء في الإعلان يجمع الاسم ورقم الجوال ثم يتركهما في ملف داخل منصة الإعلانات. إن لم ينزّل أحد هذا الملف اليوم، سيتواصل مع العميل غيرك أولاً. NexCRM يضع كل عميل جديد أمام موظف مبيعات.',
+      alt: 'لوحة تحكم NexCRM: العملاء حسب المصدر، العملاء حسب المرحلة وقيمة الصفقات',
+      sections: [
+        ['كيف يتم الربط', 'لكل مساحة عمل في NexCRM رابط خاص لاستقبال العملاء. في Zapier أو Make تختار نموذج العملاء في سناب شات أو تيك توك أو إنستقرام كبداية وهذا الرابط كنهاية. بعدها يُضاف كل عميل جديد إلى قائمة عملائك تلقائياً.'],
+        ['لكل عميل مسؤول', 'أسند العميل إلى موظف مبيعات فيصله تنبيه بالبريد. ولوحة التحكم تعرض بالاسم العملاء الذين انتظروا أكثر من 24 ساعة، فلا يبقى عميل بلا رد دون أن يلاحظه أحد.'],
+        ['تابع على واتساب بضغطة', 'افتح محادثة واتساب مع العميل من بطاقته. يستطيع NexCRM كتابة مسودة الرسالة الأولى بالعربية أو الإنجليزية، فتراجعها ثم ترسلها من رقمك.'],
+        ['اعرف أي منصة تجلب المشترين', 'يحتفظ كل عميل بمصدره. لوحة التحكم تحسب العملاء لكل مصدر، وخط المبيعات يوضح كم منهم وصل إلى صفقة وكم كانت قيمتها.'],
+      ],
+      faq: [
+        ['هل أحتاج حساباً في Zapier أو Make؟', 'نعم. يستقبل NexCRM عملاء منصات الإعلانات عبر Zapier أو Make، فتحتاج حساباً في أحدهما. وإن أردت، تتولى خدمة الإعداد لدينا الربط عنك.'],
+        ['هل أستطيع إضافة عملاء الحملات السابقة؟', 'نعم. نزّل ملف العملاء من منصة الإعلانات واستورده في NexCRM كملف إكسل أو CSV.'],
+        ['هل يعمل مع نموذج الموقع أو نماذج Google؟', 'نعم. أي أداة تستطيع إرسال البيانات إلى رابط يمكنها إضافة العملاء إلى NexCRM، ومنها نموذج موقعك ونماذج Google.'],
+        ['هل يدير NexCRM إعلاناتي؟', 'لا. تستمر في إدارة إعلاناتك من منصة الإعلانات، ويبدأ دور NexCRM عندما يعبّئ العميل النموذج.'],
+      ],
+    },
+  },
+  {
+    slug: 'excel-to-crm', shot: 'leads',
+    en: {
+      nav: 'From Excel to CRM',
+      title: 'Customer Follow-Up Sheet in Excel? Move It to a CRM | NexCRM',
+      desc: 'When the customer follow-up spreadsheet stops working: import your Excel or CSV file into NexCRM and get owners, reminders and a sales pipeline. 14-day free trial.',
+      h1: 'Move your customer follow-up sheet from Excel to a CRM',
+      lead: 'A spreadsheet is a fine place to start. It stops working when two people edit it, when nobody remembers who was meant to call back, and when the manager asks how much is about to close. Your sheet can move into NexCRM as it is.',
+      alt: 'NexCRM leads list with phone, source, status, value and owner for each lead',
+      sections: [
+        ['Signs the spreadsheet has reached its limit', 'More than one copy of the file. Customers who asked for a price and never got a second call. No way to tell which salesperson owns which customer. A total that somebody has to add up by hand.'],
+        ['Bring your file in', 'Import your Excel or CSV file and NexCRM creates the leads for you. A template file is available to download if you want to arrange your columns first.'],
+        ['What you get that a sheet does not give you', 'An owner for every lead, reminders for the follow-ups each person sets, a list of leads that have waited more than 24 hours, a pipeline that adds up the value of each stage, and WhatsApp that opens from the lead in one tap.'],
+        ['Your data stays yours', 'Export your leads to a file at any time. Plans are monthly and you can cancel whenever you like.'],
+      ],
+      faq: [
+        ['Which files can I import?', 'Excel and CSV files.'],
+        ['Can I go back to Excel later?', 'Yes. You can export your leads to a file whenever you want.'],
+        ['Will my team need training?', 'Most teams start the same day. If you want it done for you, our setup service imports your data and trains the team.'],
+        ['What does it cost?', 'Starter is SAR 349 per month, Pro is SAR 699 and Agency is SAR 1,199. The price is flat, not per user, and the 14-day trial needs no card.'],
+      ],
+    },
+    ar: {
+      nav: 'من إكسل إلى CRM',
+      title: 'جدول متابعة العملاء في إكسل؟ انقله إلى نظام CRM | NexCRM',
+      desc: 'عندما يتوقف جدول متابعة العملاء عن خدمتك: استورد ملف إكسل أو CSV إلى NexCRM واحصل على مسؤول لكل عميل وتذكيرات وخط مبيعات. تجربة مجانية 14 يوماً.',
+      h1: 'انقل جدول متابعة العملاء من إكسل إلى نظام CRM',
+      lead: 'جدول إكسل بداية جيدة. لكنه يتوقف عن خدمتك عندما يعدّله شخصان، وعندما لا يتذكر أحد من كان عليه أن يعاود الاتصال، وعندما يسأل المدير كم سيُغلق هذا الشهر. جدولك ينتقل إلى NexCRM كما هو.',
+      alt: 'قائمة العملاء في NexCRM مع الجوال والمصدر والحالة والقيمة والمسؤول لكل عميل',
+      sections: [
+        ['علامات أن الجدول وصل إلى حدّه', 'أكثر من نسخة للملف. عملاء سألوا عن السعر ولم يتصل بهم أحد مرة ثانية. لا تعرف أي موظف مسؤول عن أي عميل. وإجمالي يجمعه أحدهم يدوياً.'],
+        ['أدخل ملفك', 'استورد ملف إكسل أو CSV وينشئ NexCRM العملاء لك. ويتوفر ملف نموذجي للتنزيل إن أردت ترتيب أعمدتك أولاً.'],
+        ['ما تحصل عليه ولا يقدمه الجدول', 'مسؤول لكل عميل، تذكيرات بالمتابعات التي يحددها كل موظف، قائمة بالعملاء الذين انتظروا أكثر من 24 ساعة، خط مبيعات يجمع قيمة كل مرحلة، وواتساب يُفتح من بطاقة العميل بضغطة.'],
+        ['بياناتك تبقى لك', 'صدّر عملاءك إلى ملف في أي وقت. الاشتراك شهري وتستطيع الإلغاء متى شئت.'],
+      ],
+      faq: [
+        ['ما الملفات التي أستطيع استيرادها؟', 'ملفات إكسل و CSV.'],
+        ['هل أستطيع العودة إلى إكسل لاحقاً؟', 'نعم. تستطيع تصدير عملائك إلى ملف متى أردت.'],
+        ['هل يحتاج فريقي إلى تدريب؟', 'أغلب الفرق تبدأ في نفس اليوم. وإن أردت أن نتولى الأمر، تستورد خدمة الإعداد لدينا بياناتك وتدرب فريقك.'],
+        ['كم السعر؟', 'باقة Starter بـ 349 ريالاً شهرياً، و Pro بـ 699 ريالاً، و Agency بـ 1,199 ريالاً. السعر ثابت وليس لكل مستخدم، والتجربة المجانية 14 يوماً بدون بطاقة.'],
+      ],
+    },
+  },
 ];
 
 const UI = {
